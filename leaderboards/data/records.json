@@ -1,7 +1,7 @@
 {
  "all_time_high": {
-  "date": "2026-11-26",
-  "rating": 2956,
+  "date": "2026-11-29",
+  "rating": 2957,
   "uid": "91208070",
   "username": "Articpolarbear"
  },
@@ -11,38 +11,132 @@
    2956.0,
    2723.1,
    2512.1
+  ],
+  [
+   "2026-11-29",
+   2957.0,
+   2726.9,
+   2488.8
+  ],
+  [
+   "2026-11-30",
+   2957.0,
+   2717.1,
+   2481.9
   ]
  ],
- "biggest_drop_1d": null,
+ "biggest_drop_1d": {
+  "date": "2026-11-30",
+  "rating": -120,
+  "uid": "615886544",
+  "username": "Howar-L"
+ },
  "biggest_drop_7d": null,
- "biggest_gain_1d": null,
+ "biggest_gain_1d": {
+  "date": "2026-11-30",
+  "rating": 51,
+  "uid": "397802115",
+  "username": "stantheman11456"
+ },
  "biggest_gain_7d": null,
- "date": "2026-11-26",
+ "date": "2026-11-30",
  "longest_reign": {
-  "days": 1,
-  "end": "2026-11-26",
-  "start": "2026-11-26",
+  "days": 2,
+  "end": "2026-11-30",
+  "start": "2026-11-29",
   "uid": "91208070",
   "username": "Articpolarbear"
  },
  "most_days_at_number_one": {
-  "days": 1,
+  "days": 3,
   "uid": "91208070",
   "username": "Articpolarbear"
  },
  "most_days_in_top10": {
-  "days": 1,
-  "uid": "91208070",
-  "username": "Articpolarbear"
+  "days": 3,
+  "uid": "170879117",
+  "username": "Rooktober"
  },
  "movers": {
-  "down": [],
-  "up": []
+  "down": [
+   {
+    "change": -120,
+    "rank": 22,
+    "rating": 2526,
+    "uid": "615886544",
+    "username": "Howar-L"
+   },
+   {
+    "change": -113,
+    "rank": 57,
+    "rating": 2434,
+    "uid": "202697157",
+    "username": "Jonnie7"
+   },
+   {
+    "change": -80,
+    "rank": 77,
+    "rating": 2401,
+    "uid": "528820085",
+    "username": "Taran0915"
+   },
+   {
+    "change": -41,
+    "rank": 4,
+    "rating": 2710,
+    "uid": "470521096",
+    "username": "CrazyDoll95"
+   },
+   {
+    "change": -41,
+    "rank": 18,
+    "rating": 2559,
+    "uid": "596314302",
+    "username": "EternalVoias"
+   }
+  ],
+  "up": [
+   {
+    "change": 51,
+    "rank": 69,
+    "rating": 2414,
+    "uid": "5858078",
+    "username": "dragonoliu"
+   },
+   {
+    "change": 51,
+    "rank": 42,
+    "rating": 2464,
+    "uid": "397802115",
+    "username": "stantheman11456"
+   },
+   {
+    "change": 47,
+    "rank": 66,
+    "rating": 2416,
+    "uid": "80849638",
+    "username": "evilrobotvacuum"
+   },
+   {
+    "change": 47,
+    "rank": 67,
+    "rating": 2414,
+    "uid": "53442930",
+    "username": "waterdragon888"
+   },
+   {
+    "change": 25,
+    "rank": 64,
+    "rating": 2421,
+    "uid": "135894852",
+    "username": "gardent490"
+   }
+  ]
  },
  "number_one": {
-  "days": 1,
-  "end": "2026-11-26",
-  "start": "2026-11-26",
+  "days": 2,
+  "end": "2026-11-30",
+  "start": "2026-11-29",
   "uid": "91208070",
   "username": "Articpolarbear"
  },
