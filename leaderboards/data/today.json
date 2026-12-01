@@ -594,13 +594,13 @@
    "username": "Hapoel-TA"
   }
  ],
- "probes_failed": 4,
- "probes_sent": 347,
+ "probes_failed": 7,
+ "probes_sent": 329,
  "rows_expected": 100,
  "stats_updated": true,
  "top_n": 100,
  "warnings": [
-  "pool covers 88 of the top 100 ranks; players we have not seen may be missing from ranks 21-100",
-  "4 profile probes timed out today"
+  "pool covers 86 of the top 100 ranks; players we have not seen may be missing from ranks 21-100",
+  "7 profile probes timed out today"
  ]
 }
