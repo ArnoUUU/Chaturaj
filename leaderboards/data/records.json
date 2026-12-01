@@ -17,37 +17,125 @@
    2957.0,
    2717.1,
    2481.9
+  ],
+  [
+   "2026-12-01",
+   2957.0,
+   2717.9,
+   2485.3
   ]
  ],
- "biggest_drop_1d": null,
+ "biggest_drop_1d": {
+  "date": "2026-12-01",
+  "rating": -31,
+  "uid": "547844329",
+  "username": "elcappi20"
+ },
  "biggest_drop_7d": null,
- "biggest_gain_1d": null,
+ "biggest_gain_1d": {
+  "date": "2026-12-01",
+  "rating": 104,
+  "uid": "528820085",
+  "username": "Taran0915"
+ },
  "biggest_gain_7d": null,
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "longest_reign": {
-  "days": 1,
-  "end": "2026-11-26",
-  "start": "2026-11-26",
+  "days": 2,
+  "end": "2026-12-01",
+  "start": "2026-11-30",
   "uid": "91208070",
   "username": "Articpolarbear"
  },
  "most_days_at_number_one": {
-  "days": 2,
+  "days": 3,
   "uid": "91208070",
   "username": "Articpolarbear"
  },
  "most_days_in_top10": {
-  "days": 2,
+  "days": 3,
   "uid": "170879117",
   "username": "Rooktober"
  },
  "movers": {
-  "down": [],
-  "up": []
+  "down": [
+   {
+    "change": -31,
+    "rank": 75,
+    "rating": 2402,
+    "uid": "547844329",
+    "username": "elcappi20"
+   },
+   {
+    "change": -30,
+    "rank": 73,
+    "rating": 2408,
+    "uid": "3637882",
+    "username": "LittleMaster4Ever"
+   },
+   {
+    "change": -25,
+    "rank": 14,
+    "rating": 2587,
+    "uid": "184365981",
+    "username": "Seahawk_Fan_10"
+   },
+   {
+    "change": -21,
+    "rank": 84,
+    "rating": 2395,
+    "uid": "80849638",
+    "username": "evilrobotvacuum"
+   },
+   {
+    "change": -19,
+    "rank": 85,
+    "rating": 2395,
+    "uid": "53442930",
+    "username": "waterdragon888"
+   }
+  ],
+  "up": [
+   {
+    "change": 104,
+    "rank": 26,
+    "rating": 2505,
+    "uid": "528820085",
+    "username": "Taran0915"
+   },
+   {
+    "change": 69,
+    "rank": 13,
+    "rating": 2595,
+    "uid": "615886544",
+    "username": "Howar-L"
+   },
+   {
+    "change": 48,
+    "rank": 23,
+    "rating": 2520,
+    "uid": "50865406",
+    "username": "holapaloma2018"
+   },
+   {
+    "change": 44,
+    "rank": 65,
+    "rating": 2420,
+    "uid": "1602679",
+    "username": "oatey"
+   },
+   {
+    "change": 41,
+    "rank": 40,
+    "rating": 2475,
+    "uid": "202697157",
+    "username": "Jonnie7"
+   }
+  ]
  },
  "number_one": {
-  "days": 1,
-  "end": "2026-11-30",
+  "days": 2,
+  "end": "2026-12-01",
   "start": "2026-11-30",
   "uid": "91208070",
   "username": "Articpolarbear"
