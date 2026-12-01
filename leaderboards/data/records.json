@@ -1,7 +1,7 @@
 {
  "all_time_high": {
-  "date": "2026-11-30",
-  "rating": 2957,
+  "date": "2026-12-01",
+  "rating": 2965,
   "uid": "91208070",
   "username": "Articpolarbear"
  },
@@ -20,21 +20,21 @@
   ],
   [
    "2026-12-01",
-   2957.0,
-   2717.9,
-   2485.3
+   2965.0,
+   2714.7,
+   2481.1
   ]
  ],
  "biggest_drop_1d": {
   "date": "2026-12-01",
-  "rating": -31,
-  "uid": "547844329",
-  "username": "elcappi20"
+  "rating": -147,
+  "uid": "170879117",
+  "username": "Rooktober"
  },
  "biggest_drop_7d": null,
  "biggest_gain_1d": {
   "date": "2026-12-01",
-  "rating": 104,
+  "rating": 126,
   "uid": "528820085",
   "username": "Taran0915"
  },
@@ -54,82 +54,82 @@
  },
  "most_days_in_top10": {
   "days": 3,
-  "uid": "170879117",
-  "username": "Rooktober"
+  "uid": "338602827",
+  "username": "BAZOINGABAZOOKA"
  },
  "movers": {
   "down": [
    {
+    "change": -147,
+    "rank": 27,
+    "rating": 2504,
+    "uid": "170879117",
+    "username": "Rooktober"
+   },
+   {
+    "change": -64,
+    "rank": 64,
+    "rating": 2426,
+    "uid": "21962444",
+    "username": "gmelitzin"
+   },
+   {
+    "change": -45,
+    "rank": 41,
+    "rating": 2461,
+    "uid": "454147332",
+    "username": "hdnight"
+   },
+   {
     "change": -31,
-    "rank": 75,
+    "rank": 79,
     "rating": 2402,
     "uid": "547844329",
     "username": "elcappi20"
    },
    {
-    "change": -30,
-    "rank": 73,
-    "rating": 2408,
-    "uid": "3637882",
-    "username": "LittleMaster4Ever"
-   },
-   {
-    "change": -25,
-    "rank": 14,
-    "rating": 2587,
-    "uid": "184365981",
-    "username": "Seahawk_Fan_10"
-   },
-   {
-    "change": -21,
-    "rank": 84,
-    "rating": 2395,
-    "uid": "80849638",
-    "username": "evilrobotvacuum"
-   },
-   {
-    "change": -19,
-    "rank": 85,
-    "rating": 2395,
-    "uid": "53442930",
-    "username": "waterdragon888"
+    "change": -22,
+    "rank": 37,
+    "rating": 2472,
+    "uid": "56099334",
+    "username": "Logic-13"
    }
   ],
   "up": [
    {
-    "change": 104,
-    "rank": 26,
-    "rating": 2505,
+    "change": 126,
+    "rank": 21,
+    "rating": 2527,
     "uid": "528820085",
     "username": "Taran0915"
    },
    {
-    "change": 69,
-    "rank": 13,
-    "rating": 2595,
+    "change": 105,
+    "rank": 7,
+    "rating": 2631,
     "uid": "615886544",
     "username": "Howar-L"
    },
    {
-    "change": 48,
-    "rank": 23,
-    "rating": 2520,
-    "uid": "50865406",
-    "username": "holapaloma2018"
+    "change": 32,
+    "rank": 78,
+    "rating": 2402,
+    "uid": "428656929",
+    "username": "Xyperflex"
    },
    {
-    "change": 44,
-    "rank": 65,
-    "rating": 2420,
+    "change": 30,
+    "rank": 73,
+    "rating": 2406,
     "uid": "1602679",
     "username": "oatey"
    },
    {
-    "change": 41,
-    "rank": 40,
-    "rating": 2475,
-    "uid": "202697157",
-    "username": "Jonnie7"
+    "change": 29,
+    "rank": 30,
+    "rating": 2501,
+    "uid": "50865406",
+    "username": "holapaloma2018"
    }
   ]
  },

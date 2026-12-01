@@ -24,7 +24,7 @@
    ],
    [
     "2026-12-01",
-    98,
+    97,
     2381
    ]
   ],
@@ -36,8 +36,8 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2381,
   "peak_rating_date": "2026-12-01",
-  "rank": 98,
-  "rank_change_1d": -2,
+  "rank": 97,
+  "rank_change_1d": -1,
   "rating": 2381,
   "times_entered": 0,
   "uid": "11486998",
@@ -48,10 +48,10 @@
   "biggest_drop_7d": null,
   "biggest_gain_1d": {
    "date": "2026-12-01",
-   "rating": 12
+   "rating": 21
   },
   "biggest_gain_7d": null,
-  "change_1d": 12,
+  "change_1d": 21,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -68,34 +68,34 @@
    ],
    [
     "2026-12-01",
-    92,
-    2390
+    83,
+    2399
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 92,
+  "peak_rank": 83,
   "peak_rank_date": "2026-12-01",
-  "peak_rating": 2390,
+  "peak_rating": 2399,
   "peak_rating_date": "2026-12-01",
-  "rank": 92,
-  "rank_change_1d": 1,
-  "rating": 2390,
+  "rank": 83,
+  "rank_change_1d": 10,
+  "rating": 2399,
   "times_entered": 0,
   "uid": "11570322",
   "username": "abarber12"
  },
  "11796792": {
-  "biggest_drop_1d": null,
-  "biggest_drop_7d": null,
-  "biggest_gain_1d": {
+  "biggest_drop_1d": {
    "date": "2026-12-01",
-   "rating": 20
+   "rating": -13
   },
+  "biggest_drop_7d": null,
+  "biggest_gain_1d": null,
   "biggest_gain_7d": null,
-  "change_1d": 20,
+  "change_1d": -13,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -112,21 +112,21 @@
    ],
    [
     "2026-12-01",
-    56,
-    2437
+    75,
+    2404
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 56,
-  "peak_rank_date": "2026-12-01",
-  "peak_rating": 2437,
-  "peak_rating_date": "2026-12-01",
-  "rank": 56,
-  "rank_change_1d": 9,
-  "rating": 2437,
+  "peak_rank": 65,
+  "peak_rank_date": "2026-11-30",
+  "peak_rating": 2417,
+  "peak_rating_date": "2026-11-30",
+  "rank": 75,
+  "rank_change_1d": -10,
+  "rating": 2404,
   "times_entered": 0,
   "uid": "11796792",
   "username": "andrejc"
@@ -158,7 +158,7 @@
    ],
    [
     "2026-12-01",
-    83,
+    85,
     2397
    ]
   ],
@@ -170,19 +170,22 @@
   "peak_rank_date": "2026-11-26",
   "peak_rating": 2420,
   "peak_rating_date": "2026-11-26",
-  "rank": 83,
-  "rank_change_1d": -1,
+  "rank": 85,
+  "rank_change_1d": -3,
   "rating": 2397,
   "times_entered": 1,
   "uid": "12148482",
   "username": "dbaralic"
  },
  "12784938": {
-  "biggest_drop_1d": null,
+  "biggest_drop_1d": {
+   "date": "2026-12-01",
+   "rating": -21
+  },
   "biggest_drop_7d": null,
   "biggest_gain_1d": null,
   "biggest_gain_7d": null,
-  "change_1d": 0,
+  "change_1d": -21,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -199,21 +202,21 @@
    ],
    [
     "2026-12-01",
-    78,
-    2398
+    100,
+    2377
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 78,
-  "peak_rank_date": "2026-12-01",
+  "peak_rank": 79,
+  "peak_rank_date": "2026-11-30",
   "peak_rating": 2398,
   "peak_rating_date": "2026-11-30",
-  "rank": 78,
-  "rank_change_1d": 1,
-  "rating": 2398,
+  "rank": 100,
+  "rank_change_1d": -21,
+  "rating": 2377,
   "times_entered": 0,
   "uid": "12784938",
   "username": "anurag_b"
@@ -243,7 +246,7 @@
    ],
    [
     "2026-12-01",
-    53,
+    52,
     2441
    ]
   ],
@@ -251,12 +254,12 @@
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 53,
+  "peak_rank": 52,
   "peak_rank_date": "2026-12-01",
   "peak_rating": 2441,
   "peak_rating_date": "2026-12-01",
-  "rank": 53,
-  "rank_change_1d": 11,
+  "rank": 52,
+  "rank_change_1d": 12,
   "rating": 2441,
   "times_entered": 0,
   "uid": "135894852",
@@ -325,7 +328,7 @@
    ],
    [
     "2026-12-01",
-    30,
+    31,
     2498
    ]
   ],
@@ -337,22 +340,22 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2498,
   "peak_rating_date": "2026-11-30",
-  "rank": 30,
-  "rank_change_1d": -1,
+  "rank": 31,
+  "rank_change_1d": -2,
   "rating": 2498,
   "times_entered": 1,
   "uid": "149245799",
   "username": "AFX2012"
  },
  "15105700": {
-  "biggest_drop_1d": null,
-  "biggest_drop_7d": null,
-  "biggest_gain_1d": {
+  "biggest_drop_1d": {
    "date": "2026-12-01",
-   "rating": 30
+   "rating": -3
   },
+  "biggest_drop_7d": null,
+  "biggest_gain_1d": null,
   "biggest_gain_7d": null,
-  "change_1d": 30,
+  "change_1d": -3,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -369,21 +372,21 @@
    ],
    [
     "2026-12-01",
-    58,
-    2436
+    76,
+    2403
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 58,
-  "peak_rank_date": "2026-12-01",
-  "peak_rating": 2436,
-  "peak_rating_date": "2026-12-01",
-  "rank": 58,
-  "rank_change_1d": 15,
-  "rating": 2436,
+  "peak_rank": 73,
+  "peak_rank_date": "2026-11-30",
+  "peak_rating": 2406,
+  "peak_rating_date": "2026-11-30",
+  "rank": 76,
+  "rank_change_1d": -3,
+  "rating": 2403,
   "times_entered": 0,
   "uid": "15105700",
   "username": "Insight_123"
@@ -470,10 +473,10 @@
   "biggest_drop_7d": null,
   "biggest_gain_1d": {
    "date": "2026-12-01",
-   "rating": 44
+   "rating": 30
   },
   "biggest_gain_7d": null,
-  "change_1d": 44,
+  "change_1d": 30,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -490,21 +493,21 @@
    ],
    [
     "2026-12-01",
-    65,
-    2420
+    73,
+    2406
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 65,
+  "peak_rank": 73,
   "peak_rank_date": "2026-12-01",
-  "peak_rating": 2420,
+  "peak_rating": 2406,
   "peak_rating_date": "2026-12-01",
-  "rank": 65,
-  "rank_change_1d": 30,
-  "rating": 2420,
+  "rank": 73,
+  "rank_change_1d": 22,
+  "rating": 2406,
   "times_entered": 0,
   "uid": "1602679",
   "username": "oatey"
@@ -626,7 +629,7 @@
    ],
    [
     "2026-12-01",
-    62,
+    61,
     2430
    ]
   ],
@@ -638,8 +641,8 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2430,
   "peak_rating_date": "2026-11-26",
-  "rank": 62,
-  "rank_change_1d": -1,
+  "rank": 61,
+  "rank_change_1d": 0,
   "rating": 2430,
   "times_entered": 1,
   "uid": "16298960",
@@ -703,7 +706,7 @@
    ],
    [
     "2026-12-01",
-    80,
+    84,
     2398
    ]
   ],
@@ -711,12 +714,12 @@
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 80,
-  "peak_rank_date": "2026-12-01",
+  "peak_rank": 81,
+  "peak_rank_date": "2026-11-30",
   "peak_rating": 2398,
   "peak_rating_date": "2026-11-30",
-  "rank": 80,
-  "rank_change_1d": 1,
+  "rank": 84,
+  "rank_change_1d": -3,
   "rating": 2398,
   "times_entered": 0,
   "uid": "16714136",
@@ -749,7 +752,7 @@
    ],
    [
     "2026-12-01",
-    43,
+    40,
     2465
    ]
   ],
@@ -757,12 +760,12 @@
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 41,
-  "peak_rank_date": "2026-11-26",
+  "peak_rank": 40,
+  "peak_rank_date": "2026-12-01",
   "peak_rating": 2468,
   "peak_rating_date": "2026-11-26",
-  "rank": 43,
-  "rank_change_1d": -2,
+  "rank": 40,
+  "rank_change_1d": 1,
   "rating": 2465,
   "times_entered": 1,
   "uid": "169123531",
@@ -795,7 +798,7 @@
    ],
    [
     "2026-12-01",
-    89,
+    87,
     2392
    ]
   ],
@@ -807,28 +810,28 @@
   "peak_rank_date": "2026-11-26",
   "peak_rating": 2392,
   "peak_rating_date": "2026-11-30",
-  "rank": 89,
-  "rank_change_1d": -5,
+  "rank": 87,
+  "rank_change_1d": -3,
   "rating": 2392,
   "times_entered": 1,
   "uid": "170163381",
   "username": "Arcticpolarbear67"
  },
  "170879117": {
-  "biggest_drop_1d": null,
-  "biggest_drop_7d": null,
-  "biggest_gain_1d": {
+  "biggest_drop_1d": {
    "date": "2026-12-01",
-   "rating": 5
+   "rating": -147
   },
+  "biggest_drop_7d": null,
+  "biggest_gain_1d": null,
   "biggest_gain_7d": null,
-  "change_1d": 5,
+  "change_1d": -147,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
   "currently_on_board": true,
   "days_at_number_one": 0,
-  "days_in_top10": 3,
+  "days_in_top10": 2,
   "days_on_board": 3,
   "first_seen": "2026-11-26",
   "history": [
@@ -844,8 +847,8 @@
    ],
    [
     "2026-12-01",
-    6,
-    2656
+    27,
+    2504
    ]
   ],
   "last_seen": "2026-12-01",
@@ -854,24 +857,24 @@
   "longest_streak_days": 2,
   "peak_rank": 6,
   "peak_rank_date": "2026-11-30",
-  "peak_rating": 2656,
-  "peak_rating_date": "2026-12-01",
-  "rank": 6,
-  "rank_change_1d": 0,
-  "rating": 2656,
+  "peak_rating": 2651,
+  "peak_rating_date": "2026-11-26",
+  "rank": 27,
+  "rank_change_1d": -21,
+  "rating": 2504,
   "times_entered": 1,
   "uid": "170879117",
   "username": "Rooktober"
  },
  "179328563": {
-  "biggest_drop_1d": {
-   "date": "2026-12-01",
-   "rating": -16
-  },
+  "biggest_drop_1d": null,
   "biggest_drop_7d": null,
-  "biggest_gain_1d": null,
+  "biggest_gain_1d": {
+   "date": "2026-12-01",
+   "rating": 5
+  },
   "biggest_gain_7d": null,
-  "change_1d": -16,
+  "change_1d": 5,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -893,21 +896,21 @@
    ],
    [
     "2026-12-01",
-    28,
-    2504
+    22,
+    2525
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 23,
-  "peak_rank_date": "2026-11-30",
+  "peak_rank": 22,
+  "peak_rank_date": "2026-12-01",
   "peak_rating": 2549,
   "peak_rating_date": "2026-11-26",
-  "rank": 28,
-  "rank_change_1d": -5,
-  "rating": 2504,
+  "rank": 22,
+  "rank_change_1d": 1,
+  "rating": 2525,
   "times_entered": 1,
   "uid": "179328563",
   "username": "SenhorDasDrogas"
@@ -939,7 +942,7 @@
    ],
    [
     "2026-12-01",
-    17,
+    16,
     2566
    ]
   ],
@@ -947,12 +950,12 @@
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 17,
-  "peak_rank_date": "2026-11-30",
+  "peak_rank": 16,
+  "peak_rank_date": "2026-12-01",
   "peak_rating": 2566,
   "peak_rating_date": "2026-11-30",
-  "rank": 17,
-  "rank_change_1d": 0,
+  "rank": 16,
+  "rank_change_1d": 1,
   "rating": 2566,
   "times_entered": 1,
   "uid": "181705167",
@@ -961,12 +964,12 @@
  "184365981": {
   "biggest_drop_1d": {
    "date": "2026-12-01",
-   "rating": -25
+   "rating": -12
   },
   "biggest_drop_7d": null,
   "biggest_gain_1d": null,
   "biggest_gain_7d": null,
-  "change_1d": -25,
+  "change_1d": -12,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -988,8 +991,8 @@
    ],
    [
     "2026-12-01",
-    14,
-    2587
+    12,
+    2600
    ]
   ],
   "last_seen": "2026-12-01",
@@ -1000,9 +1003,9 @@
   "peak_rank_date": "2026-11-26",
   "peak_rating": 2643,
   "peak_rating_date": "2026-11-26",
-  "rank": 14,
-  "rank_change_1d": -3,
-  "rating": 2587,
+  "rank": 12,
+  "rank_change_1d": -1,
+  "rating": 2600,
   "times_entered": 1,
   "uid": "184365981",
   "username": "Seahawk_Fan_10"
@@ -1034,7 +1037,7 @@
    ],
    [
     "2026-12-01",
-    16,
+    15,
     2567
    ]
   ],
@@ -1042,12 +1045,12 @@
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 16,
-  "peak_rank_date": "2026-11-30",
+  "peak_rank": 15,
+  "peak_rank_date": "2026-12-01",
   "peak_rating": 2567,
   "peak_rating_date": "2026-11-30",
-  "rank": 16,
-  "rank_change_1d": 0,
+  "rank": 15,
+  "rank_change_1d": 1,
   "rating": 2567,
   "times_entered": 1,
   "uid": "199762983",
@@ -1058,10 +1061,10 @@
   "biggest_drop_7d": null,
   "biggest_gain_1d": {
    "date": "2026-12-01",
-   "rating": 41
+   "rating": 18
   },
   "biggest_gain_7d": null,
-  "change_1d": 41,
+  "change_1d": 18,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -1083,21 +1086,21 @@
    ],
    [
     "2026-12-01",
-    40,
-    2475
+    49,
+    2452
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 40,
+  "peak_rank": 49,
   "peak_rank_date": "2026-12-01",
-  "peak_rating": 2475,
+  "peak_rating": 2452,
   "peak_rating_date": "2026-12-01",
-  "rank": 40,
-  "rank_change_1d": 17,
-  "rating": 2475,
+  "rank": 49,
+  "rank_change_1d": 8,
+  "rating": 2452,
   "times_entered": 1,
   "uid": "202697157",
   "username": "Jonnie7"
@@ -1190,14 +1193,14 @@
   "username": "Oberh"
  },
  "21962444": {
-  "biggest_drop_1d": null,
-  "biggest_drop_7d": null,
-  "biggest_gain_1d": {
+  "biggest_drop_1d": {
    "date": "2026-12-01",
-   "rating": 5
+   "rating": -64
   },
+  "biggest_drop_7d": null,
+  "biggest_gain_1d": null,
   "biggest_gain_7d": null,
-  "change_1d": 5,
+  "change_1d": -64,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -1214,21 +1217,21 @@
    ],
    [
     "2026-12-01",
-    32,
-    2495
+    64,
+    2426
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 32,
-  "peak_rank_date": "2026-12-01",
-  "peak_rating": 2495,
-  "peak_rating_date": "2026-12-01",
-  "rank": 32,
-  "rank_change_1d": 1,
-  "rating": 2495,
+  "peak_rank": 33,
+  "peak_rank_date": "2026-11-30",
+  "peak_rating": 2490,
+  "peak_rating_date": "2026-11-30",
+  "rank": 64,
+  "rank_change_1d": -31,
+  "rating": 2426,
   "times_entered": 0,
   "uid": "21962444",
   "username": "gmelitzin"
@@ -1236,12 +1239,12 @@
  "229369763": {
   "biggest_drop_1d": {
    "date": "2026-12-01",
-   "rating": -12
+   "rating": -9
   },
   "biggest_drop_7d": null,
   "biggest_gain_1d": null,
   "biggest_gain_7d": null,
-  "change_1d": -12,
+  "change_1d": -9,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -1263,8 +1266,8 @@
    ],
    [
     "2026-12-01",
-    20,
-    2544
+    19,
+    2547
    ]
   ],
   "last_seen": "2026-12-01",
@@ -1275,9 +1278,9 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2556,
   "peak_rating_date": "2026-11-30",
-  "rank": 20,
-  "rank_change_1d": -1,
-  "rating": 2544,
+  "rank": 19,
+  "rank_change_1d": 0,
+  "rating": 2547,
   "times_entered": 1,
   "uid": "229369763",
   "username": "mittens1729"
@@ -1290,31 +1293,36 @@
   "change_1d": null,
   "change_30d": null,
   "change_7d": null,
-  "current_streak_days": 0,
-  "currently_on_board": false,
+  "current_streak_days": 1,
+  "currently_on_board": true,
   "days_at_number_one": 0,
   "days_in_top10": 0,
-  "days_on_board": 1,
+  "days_on_board": 2,
   "first_seen": "2026-11-26",
   "history": [
    [
     "2026-11-26",
     58,
     2434
+   ],
+   [
+    "2026-12-01",
+    74,
+    2405
    ]
   ],
-  "last_seen": "2026-11-26",
-  "left_date": "2026-11-27",
-  "left_rating": 2434,
+  "last_seen": "2026-12-01",
+  "left_date": null,
+  "left_rating": null,
   "longest_streak_days": 1,
   "peak_rank": 58,
   "peak_rank_date": "2026-11-26",
   "peak_rating": 2434,
   "peak_rating_date": "2026-11-26",
-  "rank": null,
+  "rank": 74,
   "rank_change_1d": null,
-  "rating": null,
-  "times_entered": 0,
+  "rating": 2405,
+  "times_entered": 1,
   "uid": "230536597",
   "username": "Mmmm98CH"
  },
@@ -1348,7 +1356,7 @@
    ],
    [
     "2026-12-01",
-    27,
+    26,
     2505
    ]
   ],
@@ -1360,8 +1368,8 @@
   "peak_rank_date": "2026-11-26",
   "peak_rating": 2575,
   "peak_rating_date": "2026-11-26",
-  "rank": 27,
-  "rank_change_1d": -1,
+  "rank": 26,
+  "rank_change_1d": 0,
   "rating": 2505,
   "times_entered": 1,
   "uid": "24356264",
@@ -1389,7 +1397,7 @@
    ],
    [
     "2026-12-01",
-    57,
+    55,
     2436
    ]
   ],
@@ -1397,12 +1405,12 @@
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 56,
-  "peak_rank_date": "2026-11-30",
+  "peak_rank": 55,
+  "peak_rank_date": "2026-12-01",
   "peak_rating": 2436,
   "peak_rating_date": "2026-11-30",
-  "rank": 57,
-  "rank_change_1d": -1,
+  "rank": 55,
+  "rank_change_1d": 1,
   "rating": 2436,
   "times_entered": 0,
   "uid": "251559315",
@@ -1471,7 +1479,7 @@
    ],
    [
     "2026-12-01",
-    90,
+    88,
     2391
    ]
   ],
@@ -1483,8 +1491,8 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2391,
   "peak_rating_date": "2026-11-30",
-  "rank": 90,
-  "rank_change_1d": -5,
+  "rank": 88,
+  "rank_change_1d": -3,
   "rating": 2391,
   "times_entered": 0,
   "uid": "28825298",
@@ -1507,7 +1515,7 @@
   "history": [
    [
     "2026-12-01",
-    95,
+    94,
     2383
    ]
   ],
@@ -1515,11 +1523,11 @@
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 1,
-  "peak_rank": 95,
+  "peak_rank": 94,
   "peak_rank_date": "2026-12-01",
   "peak_rating": 2383,
   "peak_rating_date": "2026-12-01",
-  "rank": 95,
+  "rank": 94,
   "rank_change_1d": null,
   "rating": 2383,
   "times_entered": 0,
@@ -1543,21 +1551,21 @@
   "history": [
    [
     "2026-12-01",
-    88,
-    2393
+    62,
+    2428
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 1,
-  "peak_rank": 88,
+  "peak_rank": 62,
   "peak_rank_date": "2026-12-01",
-  "peak_rating": 2393,
+  "peak_rating": 2428,
   "peak_rating_date": "2026-12-01",
-  "rank": 88,
+  "rank": 62,
   "rank_change_1d": null,
-  "rating": 2393,
+  "rating": 2428,
   "times_entered": 0,
   "uid": "294746309",
   "username": "CretanGR"
@@ -1589,7 +1597,7 @@
    ],
    [
     "2026-12-01",
-    74,
+    77,
     2403
    ]
   ],
@@ -1601,8 +1609,8 @@
   "peak_rank_date": "2026-11-26",
   "peak_rating": 2412,
   "peak_rating_date": "2026-11-26",
-  "rank": 74,
-  "rank_change_1d": 2,
+  "rank": 77,
+  "rank_change_1d": -1,
   "rating": 2403,
   "times_entered": 1,
   "uid": "301690219",
@@ -1630,7 +1638,7 @@
    ],
    [
     "2026-12-01",
-    60,
+    58,
     2433
    ]
   ],
@@ -1642,8 +1650,8 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2433,
   "peak_rating_date": "2026-11-30",
-  "rank": 60,
-  "rank_change_1d": -2,
+  "rank": 58,
+  "rank_change_1d": 0,
   "rating": 2433,
   "times_entered": 0,
   "uid": "304260827",
@@ -1763,7 +1771,7 @@
    ],
    [
     "2026-12-01",
-    7,
+    6,
     2648
    ]
   ],
@@ -1775,8 +1783,8 @@
   "peak_rank_date": "2026-11-26",
   "peak_rating": 2670,
   "peak_rating_date": "2026-11-26",
-  "rank": 7,
-  "rank_change_1d": 0,
+  "rank": 6,
+  "rank_change_1d": 1,
   "rating": 2648,
   "times_entered": 1,
   "uid": "338602827",
@@ -1804,8 +1812,8 @@
    ],
    [
     "2026-12-01",
-    87,
-    2393
+    99,
+    2378
    ]
   ],
   "last_seen": "2026-12-01",
@@ -1816,9 +1824,9 @@
   "peak_rank_date": "2026-11-26",
   "peak_rating": 2463,
   "peak_rating_date": "2026-11-26",
-  "rank": 87,
+  "rank": 99,
   "rank_change_1d": null,
-  "rating": 2393,
+  "rating": 2378,
   "times_entered": 1,
   "uid": "339144363",
   "username": "Freduraji"
@@ -1908,12 +1916,12 @@
  "3637882": {
   "biggest_drop_1d": {
    "date": "2026-12-01",
-   "rating": -30
+   "rating": -17
   },
   "biggest_drop_7d": null,
   "biggest_gain_1d": null,
   "biggest_gain_7d": null,
-  "change_1d": -30,
+  "change_1d": -17,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -1930,8 +1938,8 @@
    ],
    [
     "2026-12-01",
-    73,
-    2408
+    66,
+    2421
    ]
   ],
   "last_seen": "2026-12-01",
@@ -1942,9 +1950,9 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2438,
   "peak_rating_date": "2026-11-30",
-  "rank": 73,
-  "rank_change_1d": -19,
-  "rating": 2408,
+  "rank": 66,
+  "rank_change_1d": -12,
+  "rating": 2421,
   "times_entered": 0,
   "uid": "3637882",
   "username": "LittleMaster4Ever"
@@ -1952,9 +1960,12 @@
  "366124603": {
   "biggest_drop_1d": null,
   "biggest_drop_7d": null,
-  "biggest_gain_1d": null,
+  "biggest_gain_1d": {
+   "date": "2026-12-01",
+   "rating": 6
+  },
   "biggest_gain_7d": null,
-  "change_1d": 0,
+  "change_1d": 6,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -1976,21 +1987,21 @@
    ],
    [
     "2026-12-01",
-    25,
-    2508
+    24,
+    2514
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 25,
+  "peak_rank": 24,
   "peak_rank_date": "2026-12-01",
   "peak_rating": 2530,
   "peak_rating_date": "2026-11-26",
-  "rank": 25,
-  "rank_change_1d": 2,
-  "rating": 2508,
+  "rank": 24,
+  "rank_change_1d": 3,
+  "rating": 2514,
   "times_entered": 1,
   "uid": "366124603",
   "username": "Albert-Nguyen"
@@ -2022,7 +2033,7 @@
    ],
    [
     "2026-12-01",
-    12,
+    13,
     2597
    ]
   ],
@@ -2034,8 +2045,8 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2609,
   "peak_rating_date": "2026-11-26",
-  "rank": 12,
-  "rank_change_1d": 0,
+  "rank": 13,
+  "rank_change_1d": -1,
   "rating": 2597,
   "times_entered": 1,
   "uid": "38118290",
@@ -2071,7 +2082,7 @@
    ],
    [
     "2026-12-01",
-    18,
+    17,
     2558
    ]
   ],
@@ -2083,8 +2094,8 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2594,
   "peak_rating_date": "2026-11-26",
-  "rank": 18,
-  "rank_change_1d": -4,
+  "rank": 17,
+  "rank_change_1d": -3,
   "rating": 2558,
   "times_entered": 1,
   "uid": "382161709",
@@ -2117,7 +2128,7 @@
    ],
    [
     "2026-12-01",
-    52,
+    51,
     2444
    ]
   ],
@@ -2129,22 +2140,22 @@
   "peak_rank_date": "2026-11-26",
   "peak_rating": 2472,
   "peak_rating_date": "2026-11-26",
-  "rank": 52,
-  "rank_change_1d": 0,
+  "rank": 51,
+  "rank_change_1d": 1,
   "rating": 2444,
   "times_entered": 1,
   "uid": "39601340",
   "username": "PlayingFor2nd"
  },
  "397802115": {
-  "biggest_drop_1d": {
-   "date": "2026-12-01",
-   "rating": -9
-  },
+  "biggest_drop_1d": null,
   "biggest_drop_7d": null,
-  "biggest_gain_1d": null,
+  "biggest_gain_1d": {
+   "date": "2026-12-01",
+   "rating": 26
+  },
   "biggest_gain_7d": null,
-  "change_1d": -9,
+  "change_1d": 26,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -2161,21 +2172,21 @@
    ],
    [
     "2026-12-01",
-    47,
-    2455
+    33,
+    2490
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 42,
-  "peak_rank_date": "2026-11-30",
-  "peak_rating": 2464,
-  "peak_rating_date": "2026-11-30",
-  "rank": 47,
-  "rank_change_1d": -5,
-  "rating": 2455,
+  "peak_rank": 33,
+  "peak_rank_date": "2026-12-01",
+  "peak_rating": 2490,
+  "peak_rating_date": "2026-12-01",
+  "rank": 33,
+  "rank_change_1d": 9,
+  "rating": 2490,
   "times_entered": 0,
   "uid": "397802115",
   "username": "stantheman11456"
@@ -2229,9 +2240,12 @@
  "406746995": {
   "biggest_drop_1d": null,
   "biggest_drop_7d": null,
-  "biggest_gain_1d": null,
+  "biggest_gain_1d": {
+   "date": "2026-12-01",
+   "rating": 14
+  },
   "biggest_gain_7d": null,
-  "change_1d": 0,
+  "change_1d": 14,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -2253,21 +2267,21 @@
    ],
    [
     "2026-12-01",
-    51,
-    2446
+    42,
+    2460
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 50,
-  "peak_rank_date": "2026-11-30",
-  "peak_rating": 2446,
-  "peak_rating_date": "2026-11-30",
-  "rank": 51,
-  "rank_change_1d": -1,
-  "rating": 2446,
+  "peak_rank": 42,
+  "peak_rank_date": "2026-12-01",
+  "peak_rating": 2460,
+  "peak_rating_date": "2026-12-01",
+  "rank": 42,
+  "rank_change_1d": 8,
+  "rating": 2460,
   "times_entered": 1,
   "uid": "406746995",
   "username": "Charles-Baird"
@@ -2277,10 +2291,10 @@
   "biggest_drop_7d": null,
   "biggest_gain_1d": {
    "date": "2026-12-01",
-   "rating": 4
+   "rating": 7
   },
   "biggest_gain_7d": null,
-  "change_1d": 4,
+  "change_1d": 7,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -2302,21 +2316,21 @@
    ],
    [
     "2026-12-01",
-    49,
-    2450
+    47,
+    2453
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 49,
-  "peak_rank_date": "2026-11-30",
-  "peak_rating": 2450,
+  "peak_rank": 47,
+  "peak_rank_date": "2026-12-01",
+  "peak_rating": 2453,
   "peak_rating_date": "2026-12-01",
-  "rank": 49,
-  "rank_change_1d": 0,
-  "rating": 2450,
+  "rank": 47,
+  "rank_change_1d": 2,
+  "rating": 2453,
   "times_entered": 1,
   "uid": "40726332",
   "username": "dmytroilin"
@@ -2324,35 +2338,43 @@
  "412555867": {
   "biggest_drop_1d": null,
   "biggest_drop_7d": null,
-  "biggest_gain_1d": null,
+  "biggest_gain_1d": {
+   "date": "2026-12-01",
+   "rating": 3
+  },
   "biggest_gain_7d": null,
-  "change_1d": null,
+  "change_1d": 3,
   "change_30d": null,
   "change_7d": null,
-  "current_streak_days": 0,
-  "currently_on_board": false,
+  "current_streak_days": 2,
+  "currently_on_board": true,
   "days_at_number_one": 0,
   "days_in_top10": 0,
-  "days_on_board": 1,
+  "days_on_board": 2,
   "first_seen": "2026-11-30",
   "history": [
    [
     "2026-11-30",
     88,
     2384
+   ],
+   [
+    "2026-12-01",
+    92,
+    2387
    ]
   ],
-  "last_seen": "2026-11-30",
-  "left_date": "2026-12-01",
-  "left_rating": 2384,
-  "longest_streak_days": 1,
+  "last_seen": "2026-12-01",
+  "left_date": null,
+  "left_rating": null,
+  "longest_streak_days": 2,
   "peak_rank": 88,
   "peak_rank_date": "2026-11-30",
-  "peak_rating": 2384,
-  "peak_rating_date": "2026-11-30",
-  "rank": null,
-  "rank_change_1d": null,
-  "rating": null,
+  "peak_rating": 2387,
+  "peak_rating_date": "2026-12-01",
+  "rank": 92,
+  "rank_change_1d": -4,
+  "rating": 2387,
   "times_entered": 0,
   "uid": "412555867",
   "username": "SxbZer0"
@@ -2362,10 +2384,10 @@
   "biggest_drop_7d": null,
   "biggest_gain_1d": {
    "date": "2026-12-01",
-   "rating": 23
+   "rating": 32
   },
   "biggest_gain_7d": null,
-  "change_1d": 23,
+  "change_1d": 32,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -2387,21 +2409,21 @@
    ],
    [
     "2026-12-01",
-    86,
-    2393
+    78,
+    2402
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 83,
-  "peak_rank_date": "2026-11-26",
-  "peak_rating": 2393,
+  "peak_rank": 78,
+  "peak_rank_date": "2026-12-01",
+  "peak_rating": 2402,
   "peak_rating_date": "2026-12-01",
-  "rank": 86,
-  "rank_change_1d": 11,
-  "rating": 2393,
+  "rank": 78,
+  "rank_change_1d": 19,
+  "rating": 2402,
   "times_entered": 1,
   "uid": "428656929",
   "username": "Xyperflex"
@@ -2455,12 +2477,12 @@
  "454147332": {
   "biggest_drop_1d": {
    "date": "2026-12-01",
-   "rating": -12
+   "rating": -45
   },
   "biggest_drop_7d": null,
   "biggest_gain_1d": null,
   "biggest_gain_7d": null,
-  "change_1d": -12,
+  "change_1d": -45,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -2477,8 +2499,8 @@
    ],
    [
     "2026-12-01",
-    33,
-    2494
+    41,
+    2461
    ]
   ],
   "last_seen": "2026-12-01",
@@ -2489,9 +2511,9 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2506,
   "peak_rating_date": "2026-11-30",
-  "rank": 33,
-  "rank_change_1d": -5,
-  "rating": 2494,
+  "rank": 41,
+  "rank_change_1d": -13,
+  "rating": 2461,
   "times_entered": 0,
   "uid": "454147332",
   "username": "hdnight"
@@ -2523,7 +2545,7 @@
    ],
    [
     "2026-12-01",
-    21,
+    20,
     2528
    ]
   ],
@@ -2531,12 +2553,12 @@
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 21,
-  "peak_rank_date": "2026-11-26",
+  "peak_rank": 20,
+  "peak_rank_date": "2026-12-01",
   "peak_rating": 2553,
   "peak_rating_date": "2026-11-26",
-  "rank": 21,
-  "rank_change_1d": 0,
+  "rank": 20,
+  "rank_change_1d": 1,
   "rating": 2528,
   "times_entered": 1,
   "uid": "45984622",
@@ -2572,7 +2594,7 @@
    ],
    [
     "2026-12-01",
-    61,
+    59,
     2432
    ]
   ],
@@ -2584,8 +2606,8 @@
   "peak_rank_date": "2026-11-26",
   "peak_rating": 2466,
   "peak_rating_date": "2026-11-26",
-  "rank": 61,
-  "rank_change_1d": -6,
+  "rank": 59,
+  "rank_change_1d": -4,
   "rating": 2432,
   "times_entered": 1,
   "uid": "461785228",
@@ -2594,12 +2616,12 @@
  "467237342": {
   "biggest_drop_1d": {
    "date": "2026-12-01",
-   "rating": -8
+   "rating": -17
   },
   "biggest_drop_7d": null,
   "biggest_gain_1d": null,
   "biggest_gain_7d": null,
-  "change_1d": -8,
+  "change_1d": -17,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -2621,8 +2643,8 @@
    ],
    [
     "2026-12-01",
-    82,
-    2397
+    91,
+    2388
    ]
   ],
   "last_seen": "2026-12-01",
@@ -2633,9 +2655,9 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2405,
   "peak_rating_date": "2026-11-30",
-  "rank": 82,
-  "rank_change_1d": -7,
-  "rating": 2397,
+  "rank": 91,
+  "rank_change_1d": -16,
+  "rating": 2388,
   "times_entered": 1,
   "uid": "467237342",
   "username": "Rayquaza0309"
@@ -2643,9 +2665,12 @@
  "47007262": {
   "biggest_drop_1d": null,
   "biggest_drop_7d": null,
-  "biggest_gain_1d": null,
+  "biggest_gain_1d": {
+   "date": "2026-12-01",
+   "rating": 5
+  },
   "biggest_gain_7d": null,
-  "change_1d": 0,
+  "change_1d": 5,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -2667,21 +2692,21 @@
    ],
    [
     "2026-12-01",
-    31,
-    2497
+    29,
+    2502
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 30,
-  "peak_rank_date": "2026-11-30",
-  "peak_rating": 2497,
-  "peak_rating_date": "2026-11-26",
-  "rank": 31,
-  "rank_change_1d": -1,
-  "rating": 2497,
+  "peak_rank": 29,
+  "peak_rank_date": "2026-12-01",
+  "peak_rating": 2502,
+  "peak_rating_date": "2026-12-01",
+  "rank": 29,
+  "rank_change_1d": 1,
+  "rating": 2502,
   "times_entered": 1,
   "uid": "47007262",
   "username": "PositroniumAnn"
@@ -2759,7 +2784,7 @@
    ],
    [
     "2026-12-01",
-    35,
+    32,
     2493
    ]
   ],
@@ -2771,8 +2796,8 @@
   "peak_rank_date": "2026-11-26",
   "peak_rating": 2515,
   "peak_rating_date": "2026-11-26",
-  "rank": 35,
-  "rank_change_1d": -3,
+  "rank": 32,
+  "rank_change_1d": 0,
   "rating": 2493,
   "times_entered": 1,
   "uid": "48428816",
@@ -2844,7 +2869,7 @@
    ],
    [
     "2026-12-01",
-    22,
+    23,
     2523
    ]
   ],
@@ -2852,12 +2877,12 @@
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 22,
+  "peak_rank": 23,
   "peak_rank_date": "2026-12-01",
   "peak_rating": 2523,
   "peak_rating_date": "2026-12-01",
-  "rank": 22,
-  "rank_change_1d": 2,
+  "rank": 23,
+  "rank_change_1d": 1,
   "rating": 2523,
   "times_entered": 1,
   "uid": "50255676",
@@ -2890,7 +2915,7 @@
    ],
    [
     "2026-12-01",
-    41,
+    38,
     2471
    ]
   ],
@@ -2898,12 +2923,12 @@
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 39,
-  "peak_rank_date": "2026-11-30",
+  "peak_rank": 38,
+  "peak_rank_date": "2026-12-01",
   "peak_rating": 2471,
   "peak_rating_date": "2026-11-30",
-  "rank": 41,
-  "rank_change_1d": -2,
+  "rank": 38,
+  "rank_change_1d": 1,
   "rating": 2471,
   "times_entered": 1,
   "uid": "50645954",
@@ -2936,7 +2961,7 @@
    ],
    [
     "2026-12-01",
-    42,
+    39,
     2469
    ]
   ],
@@ -2944,12 +2969,12 @@
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 40,
-  "peak_rank_date": "2026-11-26",
+  "peak_rank": 39,
+  "peak_rank_date": "2026-12-01",
   "peak_rating": 2469,
   "peak_rating_date": "2026-11-26",
-  "rank": 42,
-  "rank_change_1d": -2,
+  "rank": 39,
+  "rank_change_1d": 1,
   "rating": 2469,
   "times_entered": 1,
   "uid": "506752097",
@@ -2960,10 +2985,10 @@
   "biggest_drop_7d": null,
   "biggest_gain_1d": {
    "date": "2026-12-01",
-   "rating": 48
+   "rating": 29
   },
   "biggest_gain_7d": null,
-  "change_1d": 48,
+  "change_1d": 29,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -2985,8 +3010,8 @@
    ],
    [
     "2026-12-01",
-    23,
-    2520
+    30,
+    2501
    ]
   ],
   "last_seen": "2026-12-01",
@@ -2997,9 +3022,9 @@
   "peak_rank_date": "2026-11-26",
   "peak_rating": 2550,
   "peak_rating_date": "2026-11-26",
-  "rank": 23,
-  "rank_change_1d": 15,
-  "rating": 2520,
+  "rank": 30,
+  "rank_change_1d": 8,
+  "rating": 2501,
   "times_entered": 1,
   "uid": "50865406",
   "username": "holapaloma2018"
@@ -3029,7 +3054,7 @@
    ],
    [
     "2026-12-01",
-    55,
+    54,
     2440
    ]
   ],
@@ -3041,8 +3066,8 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2440,
   "peak_rating_date": "2026-12-01",
-  "rank": 55,
-  "rank_change_1d": -2,
+  "rank": 54,
+  "rank_change_1d": -1,
   "rating": 2440,
   "times_entered": 0,
   "uid": "51822550",
@@ -3053,10 +3078,10 @@
   "biggest_drop_7d": null,
   "biggest_gain_1d": {
    "date": "2026-12-01",
-   "rating": 9
+   "rating": 26
   },
   "biggest_gain_7d": null,
-  "change_1d": 9,
+  "change_1d": 26,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -3078,21 +3103,21 @@
    ],
    [
     "2026-12-01",
-    81,
-    2397
+    69,
+    2414
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 81,
+  "peak_rank": 69,
   "peak_rank_date": "2026-12-01",
-  "peak_rating": 2397,
+  "peak_rating": 2414,
   "peak_rating_date": "2026-12-01",
-  "rank": 81,
-  "rank_change_1d": 5,
-  "rating": 2397,
+  "rank": 69,
+  "rank_change_1d": 17,
+  "rating": 2414,
   "times_entered": 1,
   "uid": "527183109",
   "username": "RemovedUsername-26050202"
@@ -3148,10 +3173,10 @@
   "biggest_drop_7d": null,
   "biggest_gain_1d": {
    "date": "2026-12-01",
-   "rating": 104
+   "rating": 126
   },
   "biggest_gain_7d": null,
-  "change_1d": 104,
+  "change_1d": 126,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -3173,21 +3198,21 @@
    ],
    [
     "2026-12-01",
-    26,
-    2505
+    21,
+    2527
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 26,
+  "peak_rank": 21,
   "peak_rank_date": "2026-12-01",
-  "peak_rating": 2505,
+  "peak_rating": 2527,
   "peak_rating_date": "2026-12-01",
-  "rank": 26,
-  "rank_change_1d": 51,
-  "rating": 2505,
+  "rank": 21,
+  "rank_change_1d": 56,
+  "rating": 2527,
   "times_entered": 1,
   "uid": "528820085",
   "username": "Taran0915"
@@ -3307,7 +3332,7 @@
    ],
    [
     "2026-12-01",
-    75,
+    79,
     2402
    ]
   ],
@@ -3319,19 +3344,22 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2433,
   "peak_rating_date": "2026-11-30",
-  "rank": 75,
-  "rank_change_1d": -16,
+  "rank": 79,
+  "rank_change_1d": -20,
   "rating": 2402,
   "times_entered": 0,
   "uid": "547844329",
   "username": "elcappi20"
  },
  "56099334": {
-  "biggest_drop_1d": null,
+  "biggest_drop_1d": {
+   "date": "2026-12-01",
+   "rating": -22
+  },
   "biggest_drop_7d": null,
   "biggest_gain_1d": null,
   "biggest_gain_7d": null,
-  "change_1d": 0,
+  "change_1d": -22,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -3353,8 +3381,8 @@
    ],
    [
     "2026-12-01",
-    34,
-    2494
+    37,
+    2472
    ]
   ],
   "last_seen": "2026-12-01",
@@ -3365,9 +3393,9 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2494,
   "peak_rating_date": "2026-11-30",
-  "rank": 34,
-  "rank_change_1d": -3,
-  "rating": 2494,
+  "rank": 37,
+  "rank_change_1d": -6,
+  "rating": 2472,
   "times_entered": 1,
   "uid": "56099334",
   "username": "Logic-13"
@@ -3411,12 +3439,12 @@
  "576236980": {
   "biggest_drop_1d": {
    "date": "2026-12-01",
-   "rating": -3
+   "rating": -18
   },
   "biggest_drop_7d": null,
   "biggest_gain_1d": null,
   "biggest_gain_7d": null,
-  "change_1d": -3,
+  "change_1d": -18,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -3439,7 +3467,7 @@
    [
     "2026-12-01",
     3,
-    2732
+    2717
    ]
   ],
   "last_seen": "2026-12-01",
@@ -3452,7 +3480,7 @@
   "peak_rating_date": "2026-11-30",
   "rank": 3,
   "rank_change_1d": 0,
-  "rating": 2732,
+  "rating": 2717,
   "times_entered": 1,
   "uid": "576236980",
   "username": "OopsMyBad2"
@@ -3525,7 +3553,7 @@
    ],
    [
     "2026-12-01",
-    36,
+    34,
     2484
    ]
   ],
@@ -3537,22 +3565,22 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2484,
   "peak_rating_date": "2026-11-30",
-  "rank": 36,
-  "rank_change_1d": -2,
+  "rank": 34,
+  "rank_change_1d": 0,
   "rating": 2484,
   "times_entered": 1,
   "uid": "586499870",
   "username": "primemelonlove"
  },
  "59571130": {
-  "biggest_drop_1d": null,
-  "biggest_drop_7d": null,
-  "biggest_gain_1d": {
+  "biggest_drop_1d": {
    "date": "2026-12-01",
-   "rating": 8
+   "rating": -5
   },
+  "biggest_drop_7d": null,
+  "biggest_gain_1d": null,
   "biggest_gain_7d": null,
-  "change_1d": 8,
+  "change_1d": -5,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -3569,21 +3597,21 @@
    ],
    [
     "2026-12-01",
-    69,
-    2414
+    81,
+    2401
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 69,
-  "peak_rank_date": "2026-12-01",
-  "peak_rating": 2414,
-  "peak_rating_date": "2026-12-01",
-  "rank": 69,
-  "rank_change_1d": 5,
-  "rating": 2414,
+  "peak_rank": 74,
+  "peak_rank_date": "2026-11-30",
+  "peak_rating": 2406,
+  "peak_rating_date": "2026-11-30",
+  "rank": 81,
+  "rank_change_1d": -7,
+  "rating": 2401,
   "times_entered": 0,
   "uid": "59571130",
   "username": "DrHorrible13"
@@ -3593,10 +3621,10 @@
   "biggest_drop_7d": null,
   "biggest_gain_1d": {
    "date": "2026-12-01",
-   "rating": 16
+   "rating": 19
   },
   "biggest_gain_7d": null,
-  "change_1d": 16,
+  "change_1d": 19,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -3618,8 +3646,8 @@
    ],
    [
     "2026-12-01",
-    15,
-    2575
+    14,
+    2578
    ]
   ],
   "last_seen": "2026-12-01",
@@ -3630,9 +3658,9 @@
   "peak_rank_date": "2026-11-26",
   "peak_rating": 2609,
   "peak_rating_date": "2026-11-26",
-  "rank": 15,
-  "rank_change_1d": 3,
-  "rating": 2575,
+  "rank": 14,
+  "rank_change_1d": 4,
+  "rating": 2578,
   "times_entered": 1,
   "uid": "596314302",
   "username": "EternalVoias"
@@ -3642,16 +3670,16 @@
   "biggest_drop_7d": null,
   "biggest_gain_1d": {
    "date": "2026-12-01",
-   "rating": 69
+   "rating": 105
   },
   "biggest_gain_7d": null,
-  "change_1d": 69,
+  "change_1d": 105,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
   "currently_on_board": true,
   "days_at_number_one": 0,
-  "days_in_top10": 0,
+  "days_in_top10": 1,
   "days_on_board": 3,
   "first_seen": "2026-11-26",
   "history": [
@@ -3667,21 +3695,21 @@
    ],
    [
     "2026-12-01",
-    13,
-    2595
+    7,
+    2631
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 13,
+  "peak_rank": 7,
   "peak_rank_date": "2026-12-01",
-  "peak_rating": 2595,
+  "peak_rating": 2631,
   "peak_rating_date": "2026-12-01",
-  "rank": 13,
-  "rank_change_1d": 9,
-  "rating": 2595,
+  "rank": 7,
+  "rank_change_1d": 15,
+  "rating": 2631,
   "times_entered": 1,
   "uid": "615886544",
   "username": "Howar-L"
@@ -3708,7 +3736,7 @@
    ],
    [
     "2026-12-01",
-    76,
+    80,
     2401
    ]
   ],
@@ -3716,12 +3744,12 @@
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 76,
-  "peak_rank_date": "2026-12-01",
+  "peak_rank": 78,
+  "peak_rank_date": "2026-11-30",
   "peak_rating": 2401,
   "peak_rating_date": "2026-11-30",
-  "rank": 76,
-  "rank_change_1d": 2,
+  "rank": 80,
+  "rank_change_1d": -2,
   "rating": 2401,
   "times_entered": 0,
   "uid": "619327336",
@@ -3785,7 +3813,7 @@
    ],
    [
     "2026-12-01",
-    99,
+    98,
     2378
    ]
   ],
@@ -3797,8 +3825,8 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2378,
   "peak_rating_date": "2026-11-30",
-  "rank": 99,
-  "rank_change_1d": -5,
+  "rank": 98,
+  "rank_change_1d": -4,
   "rating": 2378,
   "times_entered": 0,
   "uid": "63073934",
@@ -3821,21 +3849,21 @@
   "history": [
    [
     "2026-12-01",
-    66,
-    2416
+    60,
+    2432
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 1,
-  "peak_rank": 66,
+  "peak_rank": 60,
   "peak_rank_date": "2026-12-01",
-  "peak_rating": 2416,
+  "peak_rating": 2432,
   "peak_rating_date": "2026-12-01",
-  "rank": 66,
+  "rank": 60,
   "rank_change_1d": null,
-  "rating": 2416,
+  "rating": 2432,
   "times_entered": 0,
   "uid": "633384738",
   "username": "DoctorNocturnis"
@@ -3862,7 +3890,7 @@
    ],
    [
     "2026-12-01",
-    97,
+    96,
     2382
    ]
   ],
@@ -3874,8 +3902,8 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2382,
   "peak_rating_date": "2026-11-30",
-  "rank": 97,
-  "rank_change_1d": -5,
+  "rank": 96,
+  "rank_change_1d": -4,
   "rating": 2382,
   "times_entered": 0,
   "uid": "6359176",
@@ -3949,7 +3977,7 @@
    ],
    [
     "2026-12-01",
-    19,
+    18,
     2552
    ]
   ],
@@ -3957,12 +3985,12 @@
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 19,
+  "peak_rank": 18,
   "peak_rank_date": "2026-12-01",
   "peak_rating": 2552,
   "peak_rating_date": "2026-11-26",
-  "rank": 19,
-  "rank_change_1d": 1,
+  "rank": 18,
+  "rank_change_1d": 2,
   "rating": 2552,
   "times_entered": 1,
   "uid": "65620732",
@@ -4175,7 +4203,7 @@
    ],
    [
     "2026-12-01",
-    84,
+    86,
     2395
    ]
   ],
@@ -4187,8 +4215,8 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2416,
   "peak_rating_date": "2026-11-30",
-  "rank": 84,
-  "rank_change_1d": -18,
+  "rank": 86,
+  "rank_change_1d": -20,
   "rating": 2395,
   "times_entered": 0,
   "uid": "80849638",
@@ -4279,9 +4307,12 @@
  "91208070": {
   "biggest_drop_1d": null,
   "biggest_drop_7d": null,
-  "biggest_gain_1d": null,
+  "biggest_gain_1d": {
+   "date": "2026-12-01",
+   "rating": 8
+  },
   "biggest_gain_7d": null,
-  "change_1d": 0,
+  "change_1d": 8,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -4304,7 +4335,7 @@
    [
     "2026-12-01",
     1,
-    2957
+    2965
    ]
   ],
   "last_seen": "2026-12-01",
@@ -4313,11 +4344,11 @@
   "longest_streak_days": 2,
   "peak_rank": 1,
   "peak_rank_date": "2026-11-26",
-  "peak_rating": 2957,
-  "peak_rating_date": "2026-11-30",
+  "peak_rating": 2965,
+  "peak_rating_date": "2026-12-01",
   "rank": 1,
   "rank_change_1d": 0,
-  "rating": 2957,
+  "rating": 2965,
   "times_entered": 1,
   "uid": "91208070",
   "username": "Articpolarbear"
@@ -4398,7 +4429,7 @@
    ],
    [
     "2026-12-01",
-    38,
+    36,
     2481
    ]
   ],
@@ -4410,8 +4441,8 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2481,
   "peak_rating_date": "2026-11-30",
-  "rank": 38,
-  "rank_change_1d": -3,
+  "rank": 36,
+  "rank_change_1d": -1,
   "rating": 2481,
   "times_entered": 1,
   "uid": "91999678",
