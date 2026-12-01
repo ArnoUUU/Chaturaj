@@ -25,7 +25,7 @@
    "username": "Mmmm98CH"
   }
  ],
- "fetched_at": "2026-12-01T20:36:21+00:00",
+ "fetched_at": "2026-12-01T20:51:32+00:00",
  "left": [
   {
    "uid": "35836472",
@@ -488,62 +488,62 @@
   {
    "rank": 80,
    "rating": 2401,
+   "uid": "412555867",
+   "username": "SxbZer0"
+  },
+  {
+   "rank": 81,
+   "rating": 2401,
    "uid": "619327336",
    "username": "ClimateCrisisEnjoyer"
   },
   {
-   "rank": 81,
+   "rank": 82,
    "rating": 2401,
    "uid": "59571130",
    "username": "DrHorrible13"
   },
   {
-   "rank": 83,
+   "rank": 84,
    "rating": 2399,
    "uid": "11570322",
    "username": "abarber12"
   },
   {
-   "rank": 84,
+   "rank": 85,
    "rating": 2398,
    "uid": "16714136",
    "username": "sascha596"
   },
   {
-   "rank": 85,
+   "rank": 86,
    "rating": 2397,
    "uid": "12148482",
    "username": "dbaralic"
   },
   {
-   "rank": 86,
+   "rank": 87,
    "rating": 2395,
    "uid": "80849638",
    "username": "evilrobotvacuum"
   },
   {
-   "rank": 87,
+   "rank": 88,
    "rating": 2392,
    "uid": "170163381",
    "username": "Arcticpolarbear67"
   },
   {
-   "rank": 88,
+   "rank": 89,
    "rating": 2391,
    "uid": "28825298",
    "username": "ronnie123456"
   },
   {
-   "rank": 91,
+   "rank": 92,
    "rating": 2388,
    "uid": "467237342",
    "username": "Rayquaza0309"
-  },
-  {
-   "rank": 92,
-   "rating": 2387,
-   "uid": "412555867",
-   "username": "SxbZer0"
   },
   {
    "rank": 94,
@@ -582,13 +582,13 @@
    "username": "anurag_b"
   }
  ],
- "probes_failed": 6,
- "probes_sent": 400,
+ "probes_failed": 26,
+ "probes_sent": 879,
  "rows_expected": 100,
  "stats_updated": true,
  "top_n": 100,
  "warnings": [
   "pool covers 86 of the top 100 ranks; players we have not seen may be missing from ranks 21-100",
-  "6 profile probes timed out today"
+  "26 profile probes timed out today"
  ]
 }

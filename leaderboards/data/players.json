@@ -68,7 +68,7 @@
    ],
    [
     "2026-12-01",
-    83,
+    84,
     2399
    ]
   ],
@@ -76,12 +76,12 @@
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 83,
+  "peak_rank": 84,
   "peak_rank_date": "2026-12-01",
   "peak_rating": 2399,
   "peak_rating_date": "2026-12-01",
-  "rank": 83,
-  "rank_change_1d": 10,
+  "rank": 84,
+  "rank_change_1d": 9,
   "rating": 2399,
   "times_entered": 0,
   "uid": "11570322",
@@ -158,7 +158,7 @@
    ],
    [
     "2026-12-01",
-    85,
+    86,
     2397
    ]
   ],
@@ -170,8 +170,8 @@
   "peak_rank_date": "2026-11-26",
   "peak_rating": 2420,
   "peak_rating_date": "2026-11-26",
-  "rank": 85,
-  "rank_change_1d": -3,
+  "rank": 86,
+  "rank_change_1d": -4,
   "rating": 2397,
   "times_entered": 1,
   "uid": "12148482",
@@ -706,7 +706,7 @@
    ],
    [
     "2026-12-01",
-    84,
+    85,
     2398
    ]
   ],
@@ -718,8 +718,8 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2398,
   "peak_rating_date": "2026-11-30",
-  "rank": 84,
-  "rank_change_1d": -3,
+  "rank": 85,
+  "rank_change_1d": -4,
   "rating": 2398,
   "times_entered": 0,
   "uid": "16714136",
@@ -798,7 +798,7 @@
    ],
    [
     "2026-12-01",
-    87,
+    88,
     2392
    ]
   ],
@@ -810,8 +810,8 @@
   "peak_rank_date": "2026-11-26",
   "peak_rating": 2392,
   "peak_rating_date": "2026-11-30",
-  "rank": 87,
-  "rank_change_1d": -3,
+  "rank": 88,
+  "rank_change_1d": -4,
   "rating": 2392,
   "times_entered": 1,
   "uid": "170163381",
@@ -1479,7 +1479,7 @@
    ],
    [
     "2026-12-01",
-    88,
+    89,
     2391
    ]
   ],
@@ -1491,8 +1491,8 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2391,
   "peak_rating_date": "2026-11-30",
-  "rank": 88,
-  "rank_change_1d": -3,
+  "rank": 89,
+  "rank_change_1d": -4,
   "rating": 2391,
   "times_entered": 0,
   "uid": "28825298",
@@ -2340,10 +2340,10 @@
   "biggest_drop_7d": null,
   "biggest_gain_1d": {
    "date": "2026-12-01",
-   "rating": 3
+   "rating": 17
   },
   "biggest_gain_7d": null,
-  "change_1d": 3,
+  "change_1d": 17,
   "change_30d": null,
   "change_7d": null,
   "current_streak_days": 2,
@@ -2360,21 +2360,21 @@
    ],
    [
     "2026-12-01",
-    92,
-    2387
+    80,
+    2401
    ]
   ],
   "last_seen": "2026-12-01",
   "left_date": null,
   "left_rating": null,
   "longest_streak_days": 2,
-  "peak_rank": 88,
-  "peak_rank_date": "2026-11-30",
-  "peak_rating": 2387,
+  "peak_rank": 80,
+  "peak_rank_date": "2026-12-01",
+  "peak_rating": 2401,
   "peak_rating_date": "2026-12-01",
-  "rank": 92,
-  "rank_change_1d": -4,
-  "rating": 2387,
+  "rank": 80,
+  "rank_change_1d": 8,
+  "rating": 2401,
   "times_entered": 0,
   "uid": "412555867",
   "username": "SxbZer0"
@@ -2643,7 +2643,7 @@
    ],
    [
     "2026-12-01",
-    91,
+    92,
     2388
    ]
   ],
@@ -2655,8 +2655,8 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2405,
   "peak_rating_date": "2026-11-30",
-  "rank": 91,
-  "rank_change_1d": -16,
+  "rank": 92,
+  "rank_change_1d": -17,
   "rating": 2388,
   "times_entered": 1,
   "uid": "467237342",
@@ -3597,7 +3597,7 @@
    ],
    [
     "2026-12-01",
-    81,
+    82,
     2401
    ]
   ],
@@ -3609,8 +3609,8 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2406,
   "peak_rating_date": "2026-11-30",
-  "rank": 81,
-  "rank_change_1d": -7,
+  "rank": 82,
+  "rank_change_1d": -8,
   "rating": 2401,
   "times_entered": 0,
   "uid": "59571130",
@@ -3736,7 +3736,7 @@
    ],
    [
     "2026-12-01",
-    80,
+    81,
     2401
    ]
   ],
@@ -3748,8 +3748,8 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2401,
   "peak_rating_date": "2026-11-30",
-  "rank": 80,
-  "rank_change_1d": -2,
+  "rank": 81,
+  "rank_change_1d": -3,
   "rating": 2401,
   "times_entered": 0,
   "uid": "619327336",
@@ -4203,7 +4203,7 @@
    ],
    [
     "2026-12-01",
-    86,
+    87,
     2395
    ]
   ],
@@ -4215,8 +4215,8 @@
   "peak_rank_date": "2026-11-30",
   "peak_rating": 2416,
   "peak_rating_date": "2026-11-30",
-  "rank": 86,
-  "rank_change_1d": -20,
+  "rank": 87,
+  "rank_change_1d": -21,
   "rating": 2395,
   "times_entered": 0,
   "uid": "80849638",
