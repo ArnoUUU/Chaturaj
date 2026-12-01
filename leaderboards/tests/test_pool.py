@@ -75,15 +75,16 @@ def test_pool_grows_from_watch_list_without_leaders(tmp_path):
     assert all(v["in_pool"] for v in pool.values())
 
 
-def test_rank_above_250_leaves_the_pool(tmp_path):
-    # 300 players; P260 is ranked 260 and must be dropped from the pool
-    truth = [row(f"u{i}", f"P{i}", 3000 - i) for i in range(1, 301)]
+def test_pool_membership_needs_rating_not_rank(tmp_path):
+    # 600 players: ranks 1..400 rate 2000 or more, ranks 401..600 rate below. There is no rank cutoff.
+    truth = [row(f"u{i}", f"P{i}", 2400 - i if i <= 400 else 1900 - i) for i in range(1, 601)]
     client = MockClient({D[0]: truth}, leader_n=1)
     run_day(tmp_path, client, D[0])
     pool = load(tmp_path / "pool.json")
-    assert pool["u150"]["in_pool"] is True          # inside 250
-    assert pool["u260"]["in_pool"] is False         # outside 250: kept for the record, not probed as a member
-    assert "u260" not in [r["uid"] for r in load(tmp_path / "players.json").values()]
+    assert pool["u150"]["in_pool"] is True
+    assert pool["u400"]["in_pool"] is True          # deep in the ranking, still rated 2000+
+    assert pool["u560"]["in_pool"] is False         # rated under 2000: recorded, not a pool member
+    assert "u400" not in [r["uid"] for r in load(tmp_path / "players.json").values()]
 
 
 def test_dropout_from_pool_pauses_history(tmp_path):

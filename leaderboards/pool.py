@@ -1,7 +1,8 @@
 """Pure pool logic: which players to probe, what the probes say, and how the board is built.
 
 pool.json maps uid -> {uid, username, last_rank, last_rating, last_probed, in_pool}.
-in_pool is true when the last probe put the player at rank <= POOL_MAX_RANK. Pool members are
+in_pool is true when the last probe found the player ranked and rated at least SEED_MIN_RATING
+(there is no rank cutoff). Pool members are
 probed every run. Other candidates (watch list, saved games) are probed only if they were not
 probed in the last REPROBE_DAYS days, so a strong player is noticed without re-probing everyone.
 """
@@ -10,7 +11,7 @@ from __future__ import annotations
 
 from datetime import date as _date
 
-from .config import POOL_MAX_RANK, REPROBE_DAYS
+from .config import REPROBE_DAYS, SEED_MIN_RATING
 
 
 def _days(a: str, b: str) -> int:
@@ -79,7 +80,8 @@ def apply_probes(pool: dict, results: list[dict], today: str) -> dict:
             "last_rank": rank,
             "last_rating": r.get("rating"),
             "last_probed": today,
-            "in_pool": rank is not None and rank <= POOL_MAX_RANK,
+            "in_pool": rank is not None
+                       and (r.get("rating") or 0) >= SEED_MIN_RATING,
         }
     return pool
 

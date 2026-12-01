@@ -69,7 +69,7 @@ leaderboards/data/
 
 ## How complete is it?
 
-chess.com's Chaturaji leaderboard only lists the first 20 players per board and has no paging. Ranks 21 to 100 are found by looking up players one by one. chess.com reports each player's own board rank, so a rank is exact for every player the job has seen. The job builds a pool of about 250 candidates (the top 20, players seen in live games, and known players) and re-checks them each run.
+chess.com's Chaturaji leaderboard only lists the first 20 players per board and has no paging. Ranks 21 to 100 are found by looking up players one by one. chess.com reports each player's own board rank, so a rank is exact for every player the job has seen. The job builds a pool of every player it has seen who is rated 2000 or more (the top 20, players seen in live games, and known players) and re-checks them each run.
 
 The catch: a strong player nobody has seen yet can be missing from ranks 21 to 100. `coverage` in each snapshot says how it was built (`pool`, or `top20` if the lookups failed). A run that fell back to the top 20 is not published. `count` is the number of ranked players found, and the page footer repeats this. Coverage grows as the pool does.
 
