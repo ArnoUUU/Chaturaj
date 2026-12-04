@@ -5,14 +5,15 @@ Every player in it is probed every run, ranked or not. A player whose probe show
 below SEED_MIN_RATING is moved to the `below` map (pool_below.json), which is not probed
 daily; a reply with no rating keeps the player in the pool. Players in `below` come back
 through the watch list, or through saved games once REPROBE_DAYS have passed, and rejoin the
-pool if they rate high enough again.
+pool if they rate high enough again. The pool holds at most POOL_MAX players; trim_pool moves
+the weakest of the rest to `below` as well.
 """
 
 from __future__ import annotations
 
 from datetime import date as _date
 
-from .config import REPROBE_DAYS, SEED_MIN_RATING
+from .config import REPROBE_DAYS, SEED_MIN_RATING, TOP_N
 
 
 def _days(a: str, b: str) -> int:
@@ -102,6 +103,21 @@ def apply_probes(pool: dict, results: list[dict], today: str, below: dict) -> di
         }
         (pool if keep else below)[uid] = entry
         (below if keep else pool).pop(uid, None)
+    return pool
+
+
+def trim_pool(pool: dict, below: dict, max_pool: int, top_n: int = TOP_N) -> dict:
+    """Keep at most `max_pool` players in `pool`; move the others to `below`.
+
+    Kept first: players last ranked within `top_n`, then by rating (highest first), with
+    players that have no rating last.
+    """
+    def priority(uid):
+        rank, rating = pool[uid].get("last_rank"), pool[uid].get("last_rating")
+        return (not (rank and rank <= top_n), rating is None, -(rating or 0), rank or 10**9, uid)
+
+    for uid in sorted(pool, key=priority)[max_pool:]:
+        below[uid] = {**pool.pop(uid), "in_pool": False}
     return pool
 
 

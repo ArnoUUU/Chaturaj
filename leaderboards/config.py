@@ -22,5 +22,6 @@ SEED_MIN_RATING = 2000    # players rated below this are kept out of the daily p
 WATCH_FILTER = "all"      # subscribe-watch value; "all" lists live games of every kind
 REPROBE_DAYS = 7          # non-pool candidates are probed again only after this many days
 MAX_NEW_CANDIDATES = 150  # cap on non-pool candidates per run (saved games are the big source)
-MAX_PROBES = 3000         # cap on profile probes per daily run; never cuts pool members
+POOL_MAX = 1000           # most players the daily pool holds; the rest move to pool_below.json
+MAX_PROBES = 1100         # cap on profile probes per daily run; never cuts pool members
 PROBE_DELAY = 1.0         # seconds between profile probes (be polite)

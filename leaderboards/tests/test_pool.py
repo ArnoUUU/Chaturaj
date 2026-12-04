@@ -103,6 +103,29 @@ def test_unrated_stays_and_trimmed_players_can_return():
     assert "1" in pool and not below
 
 
+def test_trim_pool_keeps_top_ranked_then_highest_rated():
+    def member(uid, rank, rating):
+        return {"uid": uid, "username": uid, "last_rank": rank, "last_rating": rating, "in_pool": True}
+
+    pool = {m["uid"]: m for m in (member("unrated", None, None), member("ranked_low", 90, 2001),
+                                  member("high", None, 2600), member("mid", 300, 2300))}
+    below = {}
+    pool_mod.trim_pool(pool, below, 2, top_n=100)
+    assert sorted(pool) == ["high", "ranked_low"]
+    assert sorted(below) == ["mid", "unrated"]
+    assert not any(v["in_pool"] for v in below.values())
+
+
+def test_run_never_saves_or_probes_an_oversized_pool(tmp_path):
+    client = MockClient(climber_truth(), leader_n=1)
+    run_day(tmp_path, client, D[0], max_pool=5)
+    assert len(load(tmp_path / "pool.json")) == 5
+    summary = run_day(tmp_path, client, D[1], max_pool=3, max_probes=0)
+    assert summary["pool_members"] == 3
+    assert summary["probes_sent"] < 8                   # trimmed before probing, not only after
+    assert len(load(tmp_path / "pool.json")) == 3
+
+
 def test_dropout_from_pool_pauses_history(tmp_path):
     base = [row(f"u{i}", f"P{i}", 2500 - i * 20) for i in range(1, 7)]
     gone = [r for r in base if r[0] != "u2"]

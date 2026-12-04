@@ -26,7 +26,7 @@ from pathlib import Path
 from . import pool as pool_mod
 from . import stats
 from .config import (BOARD, LEADER_ROWS, MAX_NEW_CANDIDATES, MAX_PROBES, POOL_FILE,
-                     SEED_MIN_RATING, TOP_N)
+                     POOL_MAX, SEED_MIN_RATING, TOP_N)
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
@@ -79,7 +79,7 @@ def _previous_date(dates: list[str], date: str):
 def run(data_dir: Path, client, date: str | None = None, force: bool = False, top_n: int = TOP_N,
         board: str = BOARD, now: str | None = None, seed_min: int = SEED_MIN_RATING,
         max_probes: int = MAX_PROBES, max_new: int = MAX_NEW_CANDIDATES,
-        pool_path: Path | None = None) -> dict:
+        pool_path: Path | None = None, max_pool: int = POOL_MAX) -> dict:
     """One daily update. `client` provides leaders(), watch(), scraper(), probe(cands)."""
     date = date or _utc_today()
     now = now or datetime.now(timezone.utc).isoformat(timespec="seconds")
@@ -104,6 +104,7 @@ def run(data_dir: Path, client, date: str | None = None, force: bool = False, to
     pool = _read(pool_path, {})
     below_path = pool_path.with_name("pool_below.json")
     below = _read(below_path, {})
+    pool = pool_mod.trim_pool(pool, below, max_pool, top_n)   # so an oversized pool is not probed
     on_board_prev = [{"uid": uid, "username": rec["username"]}
                      for uid, rec in players.items() if rec.get("currently_on_board")]
     scraper = client.scraper()
@@ -121,6 +122,7 @@ def run(data_dir: Path, client, date: str | None = None, force: bool = False, to
 
     rows = validate_board(pool_mod.build_board(results, leader_rows, top_n), top_n)
     pool = pool_mod.apply_probes(pool, results, date, below)
+    pool = pool_mod.trim_pool(pool, below, max_pool, top_n)
     if len(rows) < top_n:
         warnings.append(f"pool covers {len(rows)} of the top {top_n} ranks; players we have not seen "
                         f"may be missing from ranks {len(leader_rows) + 1}-{top_n}")
