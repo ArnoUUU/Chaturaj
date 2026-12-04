@@ -257,3 +257,17 @@ def test_bad_leader_rank_rejected():
             {"rank": 5, "uid": "2", "username": "b", "rating": 990}]
     with pytest.raises(update.DataError):
         update.validate_leaders(rows)
+
+
+def test_rerun_of_a_date_drops_players_who_fell_off():
+    def snap(*uids):
+        return {"players": [{"rank": i, "uid": u, "username": u, "rating": 2500 - i}
+                            for i, u in enumerate(uids, 1)]}
+
+    players, _ = stats.apply_snapshot({}, snap("a", "b"), "2026-12-01")
+    players, _ = stats.apply_snapshot(players, snap("a", "b", "c"), "2026-12-02", "2026-12-01")
+    players, info = stats.apply_snapshot(players, snap("a"), "2026-12-02", "2026-12-01")
+    assert "c" not in players                                   # only ever seen in the replaced run
+    assert players["b"]["currently_on_board"] is False
+    assert [h[0] for h in players["b"]["history"]] == ["2026-12-01"]
+    assert [e["uid"] for e in info["left"]] == ["b"] and info["entered"] == []

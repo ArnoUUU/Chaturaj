@@ -1,10 +1,11 @@
 """Pure pool logic: which players to probe, what the probes say, and how the board is built.
 
 pool.json maps uid -> {uid, username, last_rank, last_rating, last_probed, in_pool}.
-in_pool is true when the last probe found the player ranked and rated at least SEED_MIN_RATING
-(there is no rank cutoff). Pool members are
-probed every run. Other candidates (watch list, saved games) are probed only if they were not
-probed in the last REPROBE_DAYS days, so a strong player is noticed without re-probing everyone.
+Every player in it is probed every run, ranked or not. A player whose probe shows a rating
+below SEED_MIN_RATING is moved to the `below` map (pool_below.json), which is not probed
+daily; a reply with no rating keeps the player in the pool. Players in `below` come back
+through the watch list, or through saved games once REPROBE_DAYS have passed, and rejoin the
+pool if they rate high enough again.
 """
 
 from __future__ import annotations
@@ -25,7 +26,7 @@ def _recently_probed(pool: dict, uid: str, today: str) -> bool:
 
 def gather_candidates(pool: dict, leaders: list[dict], on_board: list[dict], watch: list[dict],
                       scraper: list[dict], today: str, seed_min: int,
-                      max_new: int) -> list[dict]:
+                      max_new: int, below: dict | None = None) -> list[dict]:
     """Ordered [{uid, username, source}] to probe, without duplicates.
 
     Order (so a cap cuts the least important first): pool members, players on the board
@@ -62,27 +63,45 @@ def gather_candidates(pool: dict, leaders: list[dict], on_board: list[dict], wat
     for row in sorted(scraper, key=lambda r: -float(r.get("rating") or 0)):
         if new >= max_new:
             break
-        if float(row.get("rating") or 0) < seed_min or _recently_probed(pool, str(row["uid"]), today):
+        uid = str(row["uid"])
+        if float(row.get("rating") or 0) < seed_min or _recently_probed(pool, uid, today)                 or _recently_probed(below or {}, uid, today):
             continue
         if str(row["uid"]) not in seen and add(row["uid"], row["username"], "saved_game"):
             new += 1
     return out
 
 
-def apply_probes(pool: dict, results: list[dict], today: str) -> dict:
-    """Record each probe result. Players that were not probed keep their old entry."""
+def cap_candidates(cands: list[dict], max_probes: int) -> list[dict]:
+    """Apply the per-run probe cap to the extras only.
+
+    Pool members, players on the board yesterday and the server's top 20 are all kept, even
+    when there are more than `max_probes` of them. Watch-list and saved-game players fill
+    whatever room is left.
+    """
+    must = [c for c in cands if c["source"] in ("pool", "on_board", "leader")]
+    extra = [c for c in cands if c["source"] not in ("pool", "on_board", "leader")]
+    return must + extra[:max(0, max_probes - len(must))]
+
+
+def apply_probes(pool: dict, results: list[dict], today: str, below: dict) -> dict:
+    """Record each probe result, in `pool` or, when rated below SEED_MIN_RATING, in `below`.
+
+    Players that were not probed keep their old entry.
+    """
     for r in results:
         uid = str(r["uid"])
-        rank = r.get("rank")
-        pool[uid] = {
+        rating = r.get("rating")
+        keep = rating is None or rating >= SEED_MIN_RATING
+        entry = {
             "uid": uid,
             "username": r["username"],
-            "last_rank": rank,
-            "last_rating": r.get("rating"),
+            "last_rank": r.get("rank"),
+            "last_rating": rating,
             "last_probed": today,
-            "in_pool": rank is not None
-                       and (r.get("rating") or 0) >= SEED_MIN_RATING,
+            "in_pool": keep,
         }
+        (pool if keep else below)[uid] = entry
+        (below if keep else pool).pop(uid, None)
     return pool
 
 

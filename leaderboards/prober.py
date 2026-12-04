@@ -18,6 +18,7 @@ from .config import BOARD
 POPUP_ACTION = "player-popup"
 POPUP_MUTATION = "user_popup"
 PROBE_TIMEOUT = 8.0
+MAX_RECONNECTS = 20
 
 
 class ProbeError(RuntimeError):
@@ -47,23 +48,55 @@ def probe_one(sock, uid: str, username: str, board: str = BOARD) -> dict:
 
 
 def probe_many(sock, players: list[dict], delay: float = 1.0, board: str = BOARD,
-               max_fail_ratio: float = 0.3) -> tuple[list[dict], list[dict]]:
+               max_fail_ratio: float = 0.3, reconnect=None,
+               max_reconnects: int = MAX_RECONNECTS) -> tuple[list[dict], list[dict]]:
     """Probe each {uid, username}; returns (results, failures).
 
-    Sleeps `delay` seconds between players. A single timeout is recorded as a failure and the
-    probe continues. Raises ProbeError when the connection drops or more than `max_fail_ratio`
-    of the players time out (so the daily job can fall back instead of writing bad ranks).
+    Sleeps `delay` seconds between players. Players that time out are asked once more after
+    the first pass. When the socket fails, `reconnect()` (if given) supplies a new one and the
+    same player is retried, so one bad request or a dropped connection does not end the run.
+    Raises ProbeError when the connection cannot be restored or more than `max_fail_ratio` of
+    the players time out (so the daily job can fall back instead of writing bad ranks).
     """
-    results, failures = [], []
+    reconnects = 0
+
+    def ask(p, done: int):
+        """One player's result, or None if the server did not answer."""
+        nonlocal sock, reconnects
+        for attempt in (1, 2):
+            try:
+                return probe_one(sock, p["uid"], p["username"], board)
+            except TimeoutError:
+                return None
+            except Exception as e:   # connection-level error (includes a silent socket)
+                if reconnect is None or reconnects >= max_reconnects:
+                    raise ProbeError(f"socket error after {done} players: {type(e).__name__}: {e}") from e
+                reconnects += 1
+                try:
+                    sock = reconnect()
+                except Exception as again:
+                    raise ProbeError(f"reconnect failed after {done} players: "
+                                     f"{type(again).__name__}: {again}") from again
+        return None   # failed on two connections: treat this player as unanswered
+
+    results, missed = [], []
     for i, p in enumerate(players):
-        try:
-            results.append(probe_one(sock, p["uid"], p["username"], board))
-        except TimeoutError:
-            failures.append({"uid": str(p["uid"]), "username": p["username"], "error": "timeout"})
-        except Exception as e:   # connection-level errors end the probe
-            raise ProbeError(f"socket error after {i} players: {type(e).__name__}: {e}") from e
-        if len(failures) > max_fail_ratio * (i + 1) and len(failures) >= 5:
-            raise ProbeError(f"{len(failures)} of {i + 1} probes timed out")
+        r = ask(p, i)
+        if r is None:
+            missed.append(p)
+        else:
+            results.append(r)
+        if len(missed) > max_fail_ratio * (i + 1) and len(missed) >= 5:
+            raise ProbeError(f"{len(missed)} of {i + 1} probes timed out")
         if i + 1 < len(players):
             time.sleep(delay)
+
+    failures = []
+    for p in missed:
+        time.sleep(delay)
+        r = ask(p, len(results))
+        if r is None:
+            failures.append({"uid": str(p["uid"]), "username": p["username"], "error": "timeout"})
+        else:
+            results.append(r)
     return results, failures

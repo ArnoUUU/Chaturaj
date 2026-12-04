@@ -175,7 +175,8 @@ def apply_snapshot(players: dict, snapshot: dict, date: str, prev_date: str | No
     snapshot: {"players": [{"rank", "uid", "username", "rating"}, ...]}
     prev_date: the previous snapshot's date (None on the first run). Used for entered/left.
     info: {"entered": [{uid, username}], "left": [...], "movers": {"up": [...], "down": [...]}}
-    Re-applying the same snapshot and date replaces that day's entry, so the result is the same.
+    Re-applying a date replaces that day: a player who is no longer in the snapshot loses the
+    day's entry, and one with no other day on record is removed.
     """
     on_board: dict[str, dict] = {}
     for row in snapshot["players"]:
@@ -188,6 +189,13 @@ def apply_snapshot(players: dict, snapshot: dict, date: str, prev_date: str | No
         hist.sort(key=lambda h: h[0])
         rec["history"] = hist
         players[uid] = rec
+
+    for uid in [u for u in players if u not in on_board]:
+        hist = players[uid]["history"]
+        if any(h[0] == date for h in hist):
+            players[uid]["history"] = [h for h in hist if h[0] != date]
+            if not players[uid]["history"]:
+                del players[uid]
 
     entered, left = [], []
     for uid, rec in players.items():

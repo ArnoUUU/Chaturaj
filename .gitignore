@@ -9,6 +9,8 @@ bot/runs/
 logs/
 gui/.cache/
 scraper/data/
+scripts/
+*.bundle
 
 # Local credentials, authenticated browser profiles, and session exports
 .env
@@ -48,3 +50,5 @@ claude-playground/
 
 # local Claude Code settings (launch configs, worktrees)
 .claude/
+
+# shell scripts stay local unless there is a reason

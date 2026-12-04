@@ -18,6 +18,7 @@ from .config import BOARD, LEADER_ROWS, PROBE_DELAY, WATCH_FILTER
 
 SCRAPER_GAMES = Path(__file__).resolve().parent.parent / "scraper" / "data" / "games"
 WATCH_WAIT = 10.0
+RECONNECT_WAIT = 5.0
 
 
 class FetchError(RuntimeError):
@@ -89,10 +90,22 @@ class LiveClient:
         self.sock = None
         self.requests = 0
 
-    def __enter__(self):
+    def _connect(self):
         from scraper import ws
         kwargs = {} if self.cookies is None else {"cookies": self.cookies}
         self.sock = ws.VariantsSocket(timeout=self.timeout, **kwargs).connect()
+        return self.sock
+
+    def _reconnect(self):
+        try:
+            self.__exit__()
+        except Exception:   # the old socket is already broken
+            self.sock = None
+        time.sleep(RECONNECT_WAIT)
+        return self._connect()
+
+    def __enter__(self):
+        self._connect()
         return self
 
     def __exit__(self, *exc):
@@ -122,4 +135,5 @@ class LiveClient:
     def probe(self, candidates: list[dict], delay: float = PROBE_DELAY):
         from .prober import probe_many
         self.requests += len(candidates)
-        return probe_many(self.sock, candidates, delay=delay, board=self.board)
+        return probe_many(self.sock, candidates, delay=delay, board=self.board,
+                          reconnect=self._reconnect)

@@ -75,7 +75,7 @@ def test_pool_grows_from_watch_list_without_leaders(tmp_path):
     assert all(v["in_pool"] for v in pool.values())
 
 
-def test_pool_membership_needs_rating_not_rank(tmp_path):
+def test_players_below_the_rating_floor_are_trimmed(tmp_path):
     # 600 players: ranks 1..400 rate 2000 or more, ranks 401..600 rate below. There is no rank cutoff.
     truth = [row(f"u{i}", f"P{i}", 2400 - i if i <= 400 else 1900 - i) for i in range(1, 601)]
     client = MockClient({D[0]: truth}, leader_n=1)
@@ -83,8 +83,24 @@ def test_pool_membership_needs_rating_not_rank(tmp_path):
     pool = load(tmp_path / "pool.json")
     assert pool["u150"]["in_pool"] is True
     assert pool["u400"]["in_pool"] is True          # deep in the ranking, still rated 2000+
-    assert pool["u560"]["in_pool"] is False         # rated under 2000: recorded, not a pool member
+    assert "u560" not in pool                       # rated under 2000: trimmed from the pool
+    assert load(tmp_path / "pool_below.json")["u560"]["in_pool"] is False
     assert "u400" not in [r["uid"] for r in load(tmp_path / "players.json").values()]
+
+
+def test_unrated_stays_and_trimmed_players_can_return():
+    pool = {"1": {"uid": "1", "username": "A", "in_pool": True}}
+    below = {}
+    reply = {"uid": "1", "username": "A", "rank": None, "rating": None}
+    pool_mod.apply_probes(pool, [reply], D[0], below)
+    assert "1" in pool and not below                 # no rating is not "below 2000"
+    pool_mod.apply_probes(pool, [{**reply, "rating": 1999}], D[1], below)
+    assert not pool and "1" in below
+    saved = [{"uid": "1", "username": "A", "rating": 2100}]
+    args = (pool, [], [], [], saved)
+    assert pool_mod.gather_candidates(*args, D[2], seed_min=2000, max_new=5, below=below) == []
+    pool_mod.apply_probes(pool, [{**reply, "rating": 2000}], D[2], below)
+    assert "1" in pool and not below
 
 
 def test_dropout_from_pool_pauses_history(tmp_path):
