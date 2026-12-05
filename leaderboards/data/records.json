@@ -35,6 +35,12 @@
    2925.0,
    2704.8,
    2483.6
+  ],
+  [
+   "2026-12-05",
+   2962.0,
+   2714.0,
+   2485.9
   ]
  ],
  "biggest_drop_1d": {
@@ -56,12 +62,12 @@
   "username": "Taran0915"
  },
  "biggest_gain_7d": {
-  "date": "2026-12-03",
-  "rating": 201,
+  "date": "2026-12-05",
+  "rating": 265,
   "uid": "528820085",
   "username": "Taran0915"
  },
- "date": "2026-12-03",
+ "date": "2026-12-05",
  "longest_reign": {
   "days": 2,
   "end": "2026-12-01",
@@ -75,90 +81,18 @@
   "username": "Articpolarbear"
  },
  "most_days_in_top10": {
-  "days": 5,
+  "days": 6,
   "uid": "338602827",
   "username": "BAZOINGABAZOOKA"
  },
  "movers": {
-  "down": [
-   {
-    "change": -83,
-    "rank": 73,
-    "rating": 2410,
-    "uid": "21962444",
-    "username": "gmelitzin"
-   },
-   {
-    "change": -58,
-    "rank": 83,
-    "rating": 2394,
-    "uid": "93288496",
-    "username": "IShowSevereAutism"
-   },
-   {
-    "change": -42,
-    "rank": 81,
-    "rating": 2396,
-    "uid": "527183109",
-    "username": "RemovedUsername-26050202"
-   },
-   {
-    "change": -33,
-    "rank": 99,
-    "rating": 2378,
-    "uid": "1602679",
-    "username": "oatey"
-   },
-   {
-    "change": -32,
-    "rank": 65,
-    "rating": 2424,
-    "uid": "6446498",
-    "username": "QAQAGUATE"
-   }
-  ],
-  "up": [
-   {
-    "change": 65,
-    "rank": 49,
-    "rating": 2455,
-    "uid": "96524100",
-    "username": "FrankWuh170"
-   },
-   {
-    "change": 52,
-    "rank": 32,
-    "rating": 2503,
-    "uid": "412555867",
-    "username": "SxbZer0"
-   },
-   {
-    "change": 37,
-    "rank": 34,
-    "rating": 2499,
-    "uid": "40726332",
-    "username": "dmytroilin"
-   },
-   {
-    "change": 35,
-    "rank": 27,
-    "rating": 2524,
-    "uid": "170879117",
-    "username": "Rooktober"
-   },
-   {
-    "change": 34,
-    "rank": 56,
-    "rating": 2444,
-    "uid": "230536597",
-    "username": "Mmmm98CH"
-   }
-  ]
+  "down": [],
+  "up": []
  },
  "number_one": {
-  "days": 2,
-  "end": "2026-12-03",
-  "start": "2026-12-02",
+  "days": 1,
+  "end": "2026-12-05",
+  "start": "2026-12-05",
   "uid": "91873494",
   "username": "IHaveTheSauce"
  },
