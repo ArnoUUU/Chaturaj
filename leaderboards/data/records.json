@@ -41,6 +41,12 @@
    2962.0,
    2714.0,
    2485.9
+  ],
+  [
+   "2026-12-06",
+   2962.0,
+   2706.0,
+   2484.7
   ]
  ],
  "biggest_drop_1d": {
@@ -56,10 +62,10 @@
   "username": "Rooktober"
  },
  "biggest_gain_1d": {
-  "date": "2026-12-01",
-  "rating": 126,
-  "uid": "528820085",
-  "username": "Taran0915"
+  "date": "2026-12-06",
+  "rating": 132,
+  "uid": "93288496",
+  "username": "IShowSevereAutism"
  },
  "biggest_gain_7d": {
   "date": "2026-12-05",
@@ -67,7 +73,7 @@
   "uid": "528820085",
   "username": "Taran0915"
  },
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "longest_reign": {
   "days": 2,
   "end": "2026-12-01",
@@ -76,22 +82,94 @@
   "username": "Articpolarbear"
  },
  "most_days_at_number_one": {
-  "days": 3,
-  "uid": "91208070",
-  "username": "Articpolarbear"
+  "days": 4,
+  "uid": "91873494",
+  "username": "IHaveTheSauce"
  },
  "most_days_in_top10": {
-  "days": 6,
+  "days": 7,
   "uid": "338602827",
   "username": "BAZOINGABAZOOKA"
  },
  "movers": {
-  "down": [],
-  "up": []
+  "down": [
+   {
+    "change": -58,
+    "rank": 87,
+    "rating": 2397,
+    "uid": "3637882",
+    "username": "LittleMaster4Ever"
+   },
+   {
+    "change": -52,
+    "rank": 71,
+    "rating": 2418,
+    "uid": "169123531",
+    "username": "copium8"
+   },
+   {
+    "change": -52,
+    "rank": 41,
+    "rating": 2472,
+    "uid": "412555867",
+    "username": "SxbZer0"
+   },
+   {
+    "change": -44,
+    "rank": 15,
+    "rating": 2570,
+    "uid": "161733851",
+    "username": "Clock_bht"
+   },
+   {
+    "change": -23,
+    "rank": 58,
+    "rating": 2438,
+    "uid": "21962444",
+    "username": "gmelitzin"
+   }
+  ],
+  "up": [
+   {
+    "change": 132,
+    "rank": 24,
+    "rating": 2520,
+    "uid": "93288496",
+    "username": "IShowSevereAutism"
+   },
+   {
+    "change": 86,
+    "rank": 7,
+    "rating": 2629,
+    "uid": "615886544",
+    "username": "Howar-L"
+   },
+   {
+    "change": 38,
+    "rank": 55,
+    "rating": 2446,
+    "uid": "11486998",
+    "username": "arnav2007"
+   },
+   {
+    "change": 32,
+    "rank": 12,
+    "rating": 2602,
+    "uid": "50255676",
+    "username": "agm2920"
+   },
+   {
+    "change": 32,
+    "rank": 23,
+    "rating": 2525,
+    "uid": "48428816",
+    "username": "BBMing"
+   }
+  ]
  },
  "number_one": {
-  "days": 1,
-  "end": "2026-12-05",
+  "days": 2,
+  "end": "2026-12-06",
   "start": "2026-12-05",
   "uid": "91873494",
   "username": "IHaveTheSauce"
