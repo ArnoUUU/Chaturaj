@@ -83,6 +83,12 @@
    2928.0,
    2715.6,
    2484.7
+  ],
+  [
+   "2026-12-13",
+   2891.0,
+   2723.4,
+   2484.7
   ]
  ],
  "biggest_drop_1d": {
@@ -109,103 +115,103 @@
   "uid": "528820085",
   "username": "Taran0915"
  },
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "longest_reign": {
-  "days": 8,
-  "end": "2026-12-12",
+  "days": 9,
+  "end": "2026-12-13",
   "start": "2026-12-05",
   "uid": "91873494",
   "username": "IHaveTheSauce"
  },
  "most_days_at_number_one": {
-  "days": 10,
+  "days": 11,
   "uid": "91873494",
   "username": "IHaveTheSauce"
  },
  "most_days_in_top10": {
-  "days": 13,
+  "days": 14,
   "uid": "405776735",
   "username": "Luxeix"
  },
  "movers": {
   "down": [
    {
-    "change": -72,
-    "rank": 44,
-    "rating": 2465,
-    "uid": "24356264",
-    "username": "Counterdefender"
-   },
-   {
-    "change": -63,
-    "rank": 40,
-    "rating": 2477,
-    "uid": "390645445",
-    "username": "ObsidianInitiative"
-   },
-   {
-    "change": -55,
-    "rank": 23,
-    "rating": 2517,
-    "uid": "45984622",
-    "username": "Te7ris_4_Jeff"
-   },
-   {
-    "change": -37,
-    "rank": 41,
-    "rating": 2472,
-    "uid": "229369763",
-    "username": "mittens1729"
-   },
-   {
-    "change": -20,
-    "rank": 8,
-    "rating": 2622,
+    "change": -130,
+    "rank": 31,
+    "rating": 2492,
     "uid": "50255676",
     "username": "agm2920"
-   }
-  ],
-  "up": [
-   {
-    "change": 85,
-    "rank": 4,
-    "rating": 2739,
-    "uid": "470521096",
-    "username": "CrazyDoll95"
    },
    {
-    "change": 45,
-    "rank": 35,
-    "rating": 2491,
-    "uid": "12784938",
-    "username": "anurag_b"
-   },
-   {
-    "change": 41,
-    "rank": 34,
-    "rating": 2493,
+    "change": -100,
+    "rank": 88,
+    "rating": 2393,
     "uid": "203606653",
     "username": "Mjolnir"
    },
    {
-    "change": 31,
-    "rank": 22,
-    "rating": 2522,
+    "change": -56,
+    "rank": 41,
+    "rating": 2466,
     "uid": "573906528",
     "username": "ChessKillers112"
    },
    {
-    "change": 28,
-    "rank": 43,
-    "rating": 2468,
-    "uid": "412555867",
-    "username": "SxbZer0"
+    "change": -54,
+    "rank": 54,
+    "rating": 2449,
+    "uid": "428656929",
+    "username": "Xyperflex"
+   },
+   {
+    "change": -53,
+    "rank": 48,
+    "rating": 2454,
+    "uid": "202697157",
+    "username": "Jonnie7"
+   }
+  ],
+  "up": [
+   {
+    "change": 76,
+    "rank": 16,
+    "rating": 2567,
+    "uid": "12784938",
+    "username": "anurag_b"
+   },
+   {
+    "change": 60,
+    "rank": 7,
+    "rating": 2653,
+    "uid": "184365981",
+    "username": "Seahawk_Fan_10"
+   },
+   {
+    "change": 55,
+    "rank": 39,
+    "rating": 2471,
+    "uid": "596314302",
+    "username": "EternalVoias"
+   },
+   {
+    "change": 53,
+    "rank": 22,
+    "rating": 2518,
+    "uid": "24356264",
+    "username": "Counterdefender"
+   },
+   {
+    "change": 50,
+    "rank": 11,
+    "rating": 2602,
+    "uid": "48428816",
+    "username": "BBMing"
    }
   ]
  },
  "number_one": {
-  "days": 8,
-  "end": "2026-12-12",
+  "days": 9,
+  "end": "2026-12-13",
   "start": "2026-12-05",
   "uid": "91873494",
   "username": "IHaveTheSauce"
