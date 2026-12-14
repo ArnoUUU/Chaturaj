@@ -600,7 +600,7 @@
  "stats_updated": true,
  "top_n": 100,
  "warnings": [
-  "pool covers 94 of the top 100 ranks; players we have not seen may be missing from ranks 21-100",
+  "pool covers 95 of the top 100 ranks; players we have not seen may be missing from ranks 21-100",
   "1 profile probes timed out today"
  ]
 }
