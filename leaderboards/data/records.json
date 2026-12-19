@@ -107,6 +107,12 @@
    2919.0,
    2725.1,
    2490.4
+  ],
+  [
+   "2026-12-19",
+   2872.0,
+   2725.9,
+   2490.1
   ]
  ],
  "biggest_drop_1d": {
@@ -133,7 +139,7 @@
   "uid": "528820085",
   "username": "Taran0915"
  },
- "date": "2026-12-16",
+ "date": "2026-12-19",
  "longest_reign": {
   "days": 12,
   "end": "2026-12-16",
@@ -147,92 +153,20 @@
   "username": "IHaveTheSauce"
  },
  "most_days_in_top10": {
-  "days": 17,
+  "days": 18,
   "uid": "405776735",
   "username": "Luxeix"
  },
  "movers": {
-  "down": [
-   {
-    "change": -47,
-    "rank": 94,
-    "rating": 2385,
-    "uid": "230536597",
-    "username": "Mmmm98CH"
-   },
-   {
-    "change": -45,
-    "rank": 82,
-    "rating": 2405,
-    "uid": "93288496",
-    "username": "IShowSevereAutism"
-   },
-   {
-    "change": -44,
-    "rank": 3,
-    "rating": 2780,
-    "uid": "576236980",
-    "username": "Ardill0"
-   },
-   {
-    "change": -36,
-    "rank": 45,
-    "rating": 2469,
-    "uid": "21962444",
-    "username": "gmelitzin"
-   },
-   {
-    "change": -30,
-    "rank": 41,
-    "rating": 2479,
-    "uid": "390645445",
-    "username": "ObsidianInitiative"
-   }
-  ],
-  "up": [
-   {
-    "change": 88,
-    "rank": 25,
-    "rating": 2512,
-    "uid": "543342645",
-    "username": "qawars"
-   },
-   {
-    "change": 50,
-    "rank": 39,
-    "rating": 2493,
-    "uid": "467237342",
-    "username": "Rayquaza0309"
-   },
-   {
-    "change": 41,
-    "rank": 10,
-    "rating": 2620,
-    "uid": "184365981",
-    "username": "Seahawk_Fan_10"
-   },
-   {
-    "change": 39,
-    "rank": 37,
-    "rating": 2495,
-    "uid": "633384738",
-    "username": "DoctorNocturnis"
-   },
-   {
-    "change": 38,
-    "rank": 20,
-    "rating": 2549,
-    "uid": "45984622",
-    "username": "Te7ris_4_Jeff"
-   }
-  ]
+  "down": [],
+  "up": []
  },
  "number_one": {
-  "days": 12,
-  "end": "2026-12-16",
-  "start": "2026-12-05",
-  "uid": "91873494",
-  "username": "IHaveTheSauce"
+  "days": 1,
+  "end": "2026-12-19",
+  "start": "2026-12-19",
+  "uid": "91208070",
+  "username": "Articpolarbear"
  },
  "top_n": 100
 }
