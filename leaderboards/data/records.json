@@ -119,6 +119,12 @@
    2889.0,
    2725.9,
    2493.1
+  ],
+  [
+   "2026-12-22",
+   2908.0,
+   2737.1,
+   2496.9
   ]
  ],
  "biggest_drop_1d": {
@@ -145,7 +151,7 @@
   "uid": "528820085",
   "username": "Taran0915"
  },
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "longest_reign": {
   "days": 12,
   "end": "2026-12-16",
@@ -154,22 +160,94 @@
   "username": "IHaveTheSauce"
  },
  "most_days_at_number_one": {
-  "days": 15,
+  "days": 16,
   "uid": "91873494",
   "username": "IHaveTheSauce"
  },
  "most_days_in_top10": {
-  "days": 19,
+  "days": 20,
   "uid": "405776735",
   "username": "Luxeix"
  },
  "movers": {
-  "down": [],
-  "up": []
+  "down": [
+   {
+    "change": -58,
+    "rank": 95,
+    "rating": 2394,
+    "uid": "301690219",
+    "username": "TheDarkAxolotl"
+   },
+   {
+    "change": -39,
+    "rank": 52,
+    "rating": 2453,
+    "uid": "306573547",
+    "username": "Event_Horizons"
+   },
+   {
+    "change": -39,
+    "rank": 35,
+    "rating": 2503,
+    "uid": "467237342",
+    "username": "Rayquaza0309"
+   },
+   {
+    "change": -28,
+    "rank": 3,
+    "rating": 2764,
+    "uid": "576236980",
+    "username": "Ardill0"
+   },
+   {
+    "change": -22,
+    "rank": 29,
+    "rating": 2520,
+    "uid": "202697157",
+    "username": "Jonnie7"
+   }
+  ],
+  "up": [
+   {
+    "change": 89,
+    "rank": 7,
+    "rating": 2700,
+    "uid": "45984622",
+    "username": "Te7ris_4_Jeff"
+   },
+   {
+    "change": 64,
+    "rank": 37,
+    "rating": 2495,
+    "uid": "169123531",
+    "username": "copium8"
+   },
+   {
+    "change": 58,
+    "rank": 47,
+    "rating": 2466,
+    "uid": "586499870",
+    "username": "primemelonlove"
+   },
+   {
+    "change": 38,
+    "rank": 26,
+    "rating": 2535,
+    "uid": "461785228",
+    "username": "alejocabrera2025"
+   },
+   {
+    "change": 35,
+    "rank": 15,
+    "rating": 2605,
+    "uid": "48428816",
+    "username": "BBMing"
+   }
+  ]
  },
  "number_one": {
-  "days": 1,
-  "end": "2026-12-21",
+  "days": 2,
+  "end": "2026-12-22",
   "start": "2026-12-21",
   "uid": "91873494",
   "username": "IHaveTheSauce"
