@@ -1,39 +1,35 @@
 {
  "board": "rt:chaturaji:blitz",
- "count": 95,
+ "count": 97,
  "coverage": "pool",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "entered": [
-  {
-   "uid": "454147332",
-   "username": "hdnight"
-  },
-  {
-   "uid": "62241228",
-   "username": "PepeFumigaciones"
-  },
-  {
-   "uid": "120248540",
-   "username": "XI0Z"
-  }
- ],
- "fetched_at": "2026-12-22T06:02:27+00:00",
- "left": [
   {
    "uid": "50255676",
    "username": "agm2920"
   },
   {
-   "uid": "309106923",
-   "username": "AlbertGUYOS"
-  },
-  {
-   "uid": "615886544",
-   "username": "Howar-L"
+   "uid": "135894852",
+   "username": "gardent490"
   },
   {
    "uid": "48656108",
    "username": "Kirilovski"
+  },
+  {
+   "uid": "188517417",
+   "username": "m8ul8"
+  }
+ ],
+ "fetched_at": "2026-12-23T00:44:01+00:00",
+ "left": [
+  {
+   "uid": "15105700",
+   "username": "Insight_123"
+  },
+  {
+   "uid": "570152888",
+   "username": "Mail10r"
   }
  ],
  "players": [
@@ -75,27 +71,27 @@
   },
   {
    "rank": 7,
-   "rating": 2700,
+   "rating": 2657,
    "uid": "45984622",
    "username": "Te7ris_4_Jeff"
   },
   {
    "rank": 8,
-   "rating": 2656,
-   "uid": "12784938",
-   "username": "anurag_b"
+   "rating": 2654,
+   "uid": "405776735",
+   "username": "Gangster_h"
   },
   {
    "rank": 9,
-   "rating": 2654,
-   "uid": "405776735",
-   "username": "Luxeix"
-  },
-  {
-   "rank": 10,
    "rating": 2646,
    "uid": "170879117",
    "username": "Rooktober"
+  },
+  {
+   "rank": 10,
+   "rating": 2643,
+   "uid": "12784938",
+   "username": "anurag_b"
   },
   {
    "rank": 11,
@@ -129,19 +125,19 @@
   },
   {
    "rank": 16,
+   "rating": 2603,
+   "uid": "148673305",
+   "username": "CBD2025"
+  },
+  {
+   "rank": 17,
    "rating": 2600,
    "uid": "531908159",
    "username": "KCCheeseChess"
   },
   {
-   "rank": 17,
-   "rating": 2591,
-   "uid": "148673305",
-   "username": "CBD2025"
-  },
-  {
    "rank": 18,
-   "rating": 2585,
+   "rating": 2598,
    "uid": "397802115",
    "username": "stantheman11456"
   },
@@ -166,8 +162,8 @@
   {
    "rank": 22,
    "rating": 2555,
-   "uid": "93288496",
-   "username": "IShowSevereAutism"
+   "uid": "47007262",
+   "username": "PositroniumAnn"
   },
   {
    "rank": 23,
@@ -177,9 +173,9 @@
   },
   {
    "rank": 24,
-   "rating": 2544,
-   "uid": "47007262",
-   "username": "PositroniumAnn"
+   "rating": 2538,
+   "uid": "1522529",
+   "username": "Manchero"
   },
   {
    "rank": 25,
@@ -189,33 +185,33 @@
   },
   {
    "rank": 26,
-   "rating": 2535,
+   "rating": 2530,
    "uid": "461785228",
    "username": "alejocabrera2025"
   },
   {
    "rank": 27,
-   "rating": 2533,
-   "uid": "1522529",
-   "username": "Manchero"
+   "rating": 2519,
+   "uid": "467237342",
+   "username": "Rayquaza0309"
   },
   {
    "rank": 28,
-   "rating": 2520,
+   "rating": 2518,
    "uid": "91999678",
    "username": "Apaar27"
   },
   {
    "rank": 29,
-   "rating": 2520,
-   "uid": "202697157",
-   "username": "Jonnie7"
-  },
-  {
-   "rank": 30,
    "rating": 2517,
    "uid": "179328563",
    "username": "SenhorDasDrogas"
+  },
+  {
+   "rank": 30,
+   "rating": 2515,
+   "uid": "202697157",
+   "username": "Jonnie7"
   },
   {
    "rank": 31,
@@ -243,9 +239,9 @@
   },
   {
    "rank": 35,
-   "rating": 2503,
-   "uid": "467237342",
-   "username": "Rayquaza0309"
+   "rating": 2500,
+   "uid": "259619549",
+   "username": "JL9_is_da_best"
   },
   {
    "rank": 36,
@@ -267,9 +263,9 @@
   },
   {
    "rank": 39,
-   "rating": 2485,
-   "uid": "259619549",
-   "username": "JL9_is_da_best"
+   "rating": 2481,
+   "uid": "93288496",
+   "username": "IShowSevereAutism"
   },
   {
    "rank": 40,
@@ -291,27 +287,27 @@
   },
   {
    "rank": 43,
-   "rating": 2474,
-   "uid": "3637882",
-   "username": "LittleMaster4Ever"
-  },
-  {
-   "rank": 44,
    "rating": 2469,
    "uid": "390645445",
    "username": "ObsidianInitiative"
   },
   {
-   "rank": 45,
+   "rank": 44,
    "rating": 2467,
    "uid": "11570322",
    "username": "abarber12"
   },
   {
-   "rank": 46,
+   "rank": 45,
    "rating": 2467,
    "uid": "543342645",
    "username": "qawars"
+  },
+  {
+   "rank": 46,
+   "rating": 2466,
+   "uid": "304260827",
+   "username": "Ignacio_Campana"
   },
   {
    "rank": 47,
@@ -321,15 +317,15 @@
   },
   {
    "rank": 48,
-   "rating": 2463,
-   "uid": "50865406",
-   "username": "holapaloma2018"
+   "rating": 2465,
+   "uid": "61630746",
+   "username": "slctrBLR"
   },
   {
    "rank": 49,
-   "rating": 2460,
-   "uid": "56099334",
-   "username": "Logic-13"
+   "rating": 2463,
+   "uid": "50865406",
+   "username": "holapaloma2018"
   },
   {
    "rank": 50,
@@ -345,99 +341,105 @@
   },
   {
    "rank": 52,
-   "rating": 2453,
-   "uid": "306573547",
-   "username": "Event_Horizons"
+   "rating": 2458,
+   "uid": "3637882",
+   "username": "LittleMaster4Ever"
   },
   {
    "rank": 53,
+   "rating": 2457,
+   "uid": "412575645",
+   "username": "Forestgrizzlybear"
+  },
+  {
+   "rank": 55,
    "rating": 2450,
    "uid": "11486998",
    "username": "arnav2007"
   },
   {
-   "rank": 54,
+   "rank": 56,
    "rating": 2449,
    "uid": "15573690",
    "username": "SahinAydin"
   },
   {
-   "rank": 56,
-   "rating": 2446,
+   "rank": 57,
+   "rating": 2449,
    "uid": "251559315",
    "username": "jwallenb"
   },
   {
-   "rank": 57,
+   "rank": 58,
+   "rating": 2448,
+   "uid": "50645954",
+   "username": "qilp"
+  },
+  {
+   "rank": 59,
    "rating": 2441,
    "uid": "6446498",
    "username": "QAQAGUATE"
   },
   {
-   "rank": 58,
+   "rank": 60,
+   "rating": 2438,
+   "uid": "108101818",
+   "username": "Orangevillemike"
+  },
+  {
+   "rank": 61,
    "rating": 2438,
    "uid": "5858078",
    "username": "dragonoliu"
   },
   {
-   "rank": 59,
+   "rank": 62,
    "rating": 2438,
    "uid": "21556802",
    "username": "Oberh"
   },
   {
-   "rank": 60,
+   "rank": 63,
    "rating": 2436,
    "uid": "96524100",
    "username": "FrankWuh170"
   },
   {
-   "rank": 61,
-   "rating": 2435,
-   "uid": "304260827",
-   "username": "Ignacio_Campana"
+   "rank": 64,
+   "rating": 2433,
+   "uid": "56099334",
+   "username": "Logic-13"
   },
   {
-   "rank": 62,
-   "rating": 2432,
+   "rank": 66,
+   "rating": 2431,
+   "uid": "51822550",
+   "username": "edforte78"
+  },
+  {
+   "rank": 67,
+   "rating": 2427,
+   "uid": "12148482",
+   "username": "dbaralic"
+  },
+  {
+   "rank": 68,
+   "rating": 2426,
    "uid": "165379709",
    "username": "Sheique"
   },
   {
-   "rank": 64,
-   "rating": 2431,
-   "uid": "428656929",
-   "username": "Xyperflex"
-  },
-  {
-   "rank": 65,
-   "rating": 2429,
-   "uid": "50645954",
-   "username": "qilp"
-  },
-  {
-   "rank": 66,
-   "rating": 2429,
-   "uid": "412575645",
-   "username": "Forestgrizzlybear"
-  },
-  {
-   "rank": 67,
-   "rating": 2425,
-   "uid": "108101818",
-   "username": "Orangevillemike"
-  },
-  {
    "rank": 69,
-   "rating": 2423,
-   "uid": "109714140",
-   "username": "MarvelousStraw"
+   "rating": 2424,
+   "uid": "50255676",
+   "username": "agm2920"
   },
   {
    "rank": 70,
    "rating": 2423,
-   "uid": "51822550",
-   "username": "edforte78"
+   "uid": "109714140",
+   "username": "MarvelousStraw"
   },
   {
    "rank": 71,
@@ -459,161 +461,167 @@
   },
   {
    "rank": 74,
-   "rating": 2421,
-   "uid": "12148482",
-   "username": "dbaralic"
-  },
-  {
-   "rank": 76,
-   "rating": 2417,
-   "uid": "6359176",
-   "username": "Guuuude"
-  },
-  {
-   "rank": 77,
-   "rating": 2417,
-   "uid": "61630746",
-   "username": "slctrBLR"
-  },
-  {
-   "rank": 78,
    "rating": 2416,
    "uid": "429693273",
    "username": "jahimess"
   },
   {
-   "rank": 79,
+   "rank": 75,
    "rating": 2416,
    "uid": "110613496",
    "username": "DarkstalkWoomyArras"
   },
   {
-   "rank": 80,
+   "rank": 76,
    "rating": 2414,
    "uid": "63073934",
    "username": "NoctuEagle"
   },
   {
-   "rank": 81,
+   "rank": 77,
    "rating": 2414,
    "uid": "59741788",
    "username": "jmnb"
   },
   {
-   "rank": 82,
+   "rank": 78,
    "rating": 2413,
    "uid": "59571130",
    "username": "DrHorrible13"
   },
   {
-   "rank": 83,
+   "rank": 79,
    "rating": 2412,
    "uid": "76614172",
    "username": "paquito1972"
   },
   {
-   "rank": 84,
+   "rank": 80,
+   "rating": 2411,
+   "uid": "306573547",
+   "username": "Event_Horizons"
+  },
+  {
+   "rank": 81,
    "rating": 2409,
    "uid": "134660696",
    "username": "VeganOne"
   },
   {
-   "rank": 85,
+   "rank": 82,
    "rating": 2406,
    "uid": "16714136",
    "username": "sascha596"
   },
   {
-   "rank": 86,
+   "rank": 83,
+   "rating": 2406,
+   "uid": "6359176",
+   "username": "Guuuude"
+  },
+  {
+   "rank": 84,
    "rating": 2403,
    "uid": "7943390",
    "username": "djoletoro"
   },
   {
-   "rank": 87,
+   "rank": 85,
    "rating": 2403,
    "uid": "175095291",
    "username": "Bidakterakhir"
   },
   {
-   "rank": 88,
+   "rank": 86,
    "rating": 2403,
    "uid": "203606653",
    "username": "Mjolnir"
   },
   {
-   "rank": 90,
+   "rank": 88,
+   "rating": 2401,
+   "uid": "428656929",
+   "username": "Xyperflex"
+  },
+  {
+   "rank": 89,
    "rating": 2401,
    "uid": "38782298",
    "username": "Philodina"
   },
   {
-   "rank": 91,
+   "rank": 90,
    "rating": 2399,
    "uid": "396955957",
    "username": "kesserk"
   },
   {
-   "rank": 92,
+   "rank": 91,
    "rating": 2396,
    "uid": "16031086",
    "username": "Hapoel-TA"
   },
   {
-   "rank": 93,
+   "rank": 92,
    "rating": 2396,
    "uid": "32565478",
    "username": "ravitejakakarala"
   },
   {
-   "rank": 94,
-   "rating": 2395,
-   "uid": "15105700",
-   "username": "Insight_123"
-  },
-  {
-   "rank": 95,
-   "rating": 2394,
-   "uid": "301690219",
-   "username": "TheDarkAxolotl"
-  },
-  {
-   "rank": 96,
-   "rating": 2391,
-   "uid": "570152888",
-   "username": "Mail10r"
-  },
-  {
-   "rank": 97,
+   "rank": 93,
    "rating": 2390,
    "uid": "547844329",
    "username": "elcappi20"
   },
   {
-   "rank": 98,
+   "rank": 94,
    "rating": 2389,
    "uid": "632229086",
    "username": "toshioisapen2026"
   },
   {
-   "rank": 99,
+   "rank": 95,
    "rating": 2386,
    "uid": "120248540",
    "username": "XI0Z"
   },
   {
-   "rank": 100,
+   "rank": 96,
+   "rating": 2386,
+   "uid": "48656108",
+   "username": "Kirilovski"
+  },
+  {
+   "rank": 97,
    "rating": 2384,
    "uid": "454147332",
    "username": "hdnight"
+  },
+  {
+   "rank": 98,
+   "rating": 2384,
+   "uid": "188517417",
+   "username": "m8ul8"
+  },
+  {
+   "rank": 99,
+   "rating": 2384,
+   "uid": "301690219",
+   "username": "TheDarkAxolotl"
+  },
+  {
+   "rank": 100,
+   "rating": 2383,
+   "uid": "135894852",
+   "username": "gardent490"
   }
  ],
  "probes_failed": 0,
- "probes_sent": 1054,
+ "probes_sent": 1053,
  "rows_expected": 100,
  "stats_updated": true,
  "top_n": 100,
  "warnings": [
-  "pool covers 95 of the top 100 ranks; players we have not seen may be missing from ranks 21-100"
+  "pool covers 97 of the top 100 ranks; players we have not seen may be missing from ranks 21-100"
  ]
 }
