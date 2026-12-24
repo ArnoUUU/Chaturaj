@@ -616,12 +616,13 @@
    "username": "gardent490"
   }
  ],
- "probes_failed": 0,
- "probes_sent": 1053,
+ "probes_failed": 5,
+ "probes_sent": 1075,
  "rows_expected": 100,
  "stats_updated": true,
  "top_n": 100,
  "warnings": [
-  "pool covers 97 of the top 100 ranks; players we have not seen may be missing from ranks 21-100"
+  "pool covers 95 of the top 100 ranks; players we have not seen may be missing from ranks 21-100",
+  "5 profile probes timed out today"
  ]
 }
