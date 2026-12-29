@@ -61,11 +61,20 @@ function botLabel(ref) {
 }
 
 function optionsFor(select) {
+  const groups = new Map();
   for (const o of app.bots.options) {
     const op = document.createElement("option");
     op.value = o.value;
-    op.textContent = o.label;
-    select.appendChild(op);
+    op.textContent = o.label + (o.unavailable ? " · unavailable" : "");
+    op.disabled = !!o.unavailable;
+    op.title = o.unavailable || o.note;
+    if (o.group && !groups.has(o.group)) {
+      const group = document.createElement("optgroup");
+      group.label = o.group;
+      select.appendChild(group);
+      groups.set(o.group, group);
+    }
+    (groups.get(o.group) || select).appendChild(op);
   }
   return select;
 }
@@ -81,11 +90,39 @@ function buildSetup() {
     row.innerHTML = `<span class="swatch" style="background:${COLORS[c]}"></span><span class="sname">${NAMES[c]}</span>`;
     const sel = optionsFor(document.createElement("select"));
     sel.id = "seat-" + c;
+    sel.setAttribute("aria-label", NAMES[c] + " player");
     const want = app.lastSeats ? app.lastSeats[c] : (c === "R" ? "human" : app.bots.default);
     sel.value = [...sel.options].some((o) => o.value === want) ? want : app.bots.default;
     row.appendChild(sel);
+    const note = document.createElement("small");
+    note.className = "seat-note";
+    sel.onchange = () => {
+      note.textContent = sel.value === "human" ? "" : sel.selectedOptions[0]?.title;
+    };
+    sel.onchange();
+    row.appendChild(note);
     box.appendChild(row);
   }
+  const lineup = $("lineup");
+  const available = new Set(app.bots.options.filter(o => !o.unavailable).map(o => o.value));
+  const pool = [...available].filter(v => v.startsWith("opponent_pool/"));
+  const presets = [
+    ["Practice against three styles", ["human", "uniform", "greedy:naive", "greedy:greedy"]],
+    ["Face the opponent pool", ["human", ...pool.slice(0, 3)]],
+    ["Watch a mixed game", ["greedy:greedy", "greedy:greedy-trade", "uniform", pool[0]]],
+  ].filter(([, seats]) => seats.length === 4 && seats.every(s => available.has(s)));
+  lineup.replaceChildren(new Option("Custom seats", ""));
+  presets.forEach(([label], i) => lineup.add(new Option(label, String(i))));
+  lineup.onchange = () => {
+    if (lineup.value === "") return;
+    const seats = presets[Number(lineup.value)][1];
+    [...ORDER].forEach((color, i) => {
+      const sel = $("seat-" + color);
+      sel.value = seats[i];
+      sel.onchange();
+    });
+  };
+  box.onchange = () => { lineup.value = ""; };
   syncTimeControl(app.lastTime);
   $("setup-err").textContent = "";
 }

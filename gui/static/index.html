@@ -9,8 +9,9 @@
 <body>
 <main>
   <section id="setup" class="panel" hidden>
-    <h1>Chaturaji</h1>
+    <div class="heading"><h1>Chaturaji</h1><a href="/models" target="_blank" rel="noopener">About models ↗</a></div>
     <p class="muted">Choose who plays each side: a person (Human) or a bot. Several people can share one screen and take turns.</p>
+    <label class="field">Lineup <select id="lineup"></select></label>
     <div id="seats"></div>
     <label class="field">Time control
       <select id="time-preset"></select>
@@ -47,7 +48,7 @@
         <button id="resign">Resign</button>
         <button id="new">New game</button>
       </div>
-      <div class="box"><b>Players</b><div id="players" class="players"></div></div>
+      <div class="box"><div class="heading"><b>Players</b><a href="/models" target="_blank" rel="noopener">About models ↗</a></div><div id="players" class="players"></div></div>
       <div class="box"><b>Moves</b><div id="moves" class="moves" role="list"></div></div>
       <div class="box"><b>Bots</b><div id="bots" class="muted small"></div></div>
     </aside>

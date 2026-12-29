@@ -57,3 +57,42 @@ select{min-width:260px}
   .board{grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:repeat(8,minmax(0,1fr));width:min(92vw,512px);height:min(92vw,512px)}
   .sq{width:auto;height:auto}
 }
+
+
+:root{--muted:#bdb9b2}
+.heading{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+a{color:#b5dc94;text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid #b5dc94;outline-offset:3px}
+.seatrow{display:grid;grid-template-columns:16px 54px minmax(0,1fr);gap:4px 10px;margin:14px 0}
+.seat-note{grid-column:3;color:var(--muted);font-size:12px;line-height:1.45}
+.seat-note:empty{display:none}
+select,.field input{min-width:0;width:100%}
+.player select{width:0}
+.board-col{width:min(100%,552px);min-width:0}
+.clocks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.clock{min-width:0}
+.guide{width:min(100%,800px);padding:18px 0 56px}
+.guide h1{font-size:32px;margin:28px 0 6px;letter-spacing:-.8px}
+.guide p{margin:0;line-height:1.6;color:#d2cec7}
+.guide nav{display:flex;gap:10px 20px;flex-wrap:wrap;margin:22px 0}
+.guide section{scroll-margin-top:16px;margin-top:32px}
+.guide h2{font-size:18px;margin:0 0 10px}
+.model-row{display:grid;grid-template-columns:30% 1fr;gap:20px;padding:16px 18px;background:var(--panel);overflow-wrap:anywhere}
+.model-row+.model-row{border-top:1px solid var(--line)}
+.model-row:first-of-type{border-radius:10px 10px 0 0}
+.model-row:last-child{border-radius:0 0 10px 10px}
+.model-row h3{margin:0;font-size:15px;color:#faf8f5}
+.missing{display:block;margin-top:6px;color:#f2c68d}
+.sq.dot::after{left:50%;top:50%;transform:translate(-50%,-50%);width:25%;height:25%}
+@media(max-width:620px){
+  main{padding:12px}
+  .board{width:min(100%,512px);height:auto;aspect-ratio:1}
+  .clocks{gap:5px}
+  .clock{padding:5px 3px}
+  .clock .ck{font-size:14px}
+  .clock .score{font-size:17px}
+  .model-row{grid-template-columns:1fr;gap:5px}
+  .panel{padding:16px}
+  .seat-note{grid-column:2/-1}
+}

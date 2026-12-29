@@ -102,22 +102,43 @@ def list_bots() -> dict:
     """Everything a side can be set to (Human, the bots) and which one is the default."""
     from bot import benchmark
     from bot.registry import find_model
-    options = [{"value": HUMAN, "label": "Human"}]
+    options = [{"value": HUMAN, "label": "Human", "note": "Play this seat on the board."}]
     bench = benchmark.current()
-    bench_path = find_model(bench["model"]).resolve() if bench else None
+    try:
+        bench_path = find_model(bench["model"]).resolve() if bench else None
+    except FileNotFoundError:
+        bench_path = None
     for path in sorted((ROOT / "models" / "opponent_pool").glob("*.pt"), key=lambda p: p.name):
         label = path.stem.replace("BEST_", "")
         if path.name.startswith("BEST_"):
             label += " (best)"
         if path.resolve() == bench_path:
             label += " (benchmark)"
-        options.append({"value": f"opponent_pool/{path.name}", "label": f"Pool: {label}"})
+        try:
+            meta = json.loads(path.with_suffix(".meta.json").read_text(encoding="utf8"))
+        except (OSError, ValueError):
+            meta = {}
+        training = meta.get("args") or {}
+        note = "Uses a saved neural network to guide Monte Carlo tree search."
+        if training.get("player"):
+            scope = "one-minute games with a five-second increment" if training.get("time_controls") == ["1 | 5"] else "games"
+            note = f"Trained on {scope} featuring {training['player']}. Uses Monte Carlo tree search."
+        elif path.stem == "league_model":
+            note = "Trained through league play against a changing pool of opponents."
+        options.append(dict(value=f"opponent_pool/{path.name}", label=label.replace("_model", ""),
+                            group="Opponent pool", note=note))
     for row in _index_rows():
-        options.append({"value": row["label"], "label": f"Model: {row['label']}"})
-    options.append({"value": UNIFORM, "label": "Uniform (no model, weak)"})
+        options.append(dict(value=row["label"], label=row["label"], group="Training runs",
+                            note=f"Saved {row.get('kind', 'network')} checkpoint with Monte Carlo tree search."))
+    options.append(dict(value=UNIFORM, label="Uniform", group="Baselines",
+                        note="Gives every legal move the same starting weight. An easy practice opponent."))
     from bot.greedy import PRESETS
     for name in PRESETS:
-        options.append({"value": GREEDY_PREFIX + name, "label": f"Greedy: {name} (alpha-beta, no network)"})
+        notes = {"greedy": "Looks for captures while protecting its own pieces.",
+                 "greedy-trade": "Rewards exchanges more readily than standard Greedy.",
+                 "naive": "Plays for immediate material and pawn progress with less attention to threats."}
+        options.append(dict(value=GREEDY_PREFIX + name, label=name.replace("-", " ").title(),
+                            group="Baselines", note=notes[name]))
     # the default bot is a file path or 'uniform'; pick the option that names the same file
     default_value = UNIFORM
     target = default_bot()
@@ -703,6 +724,8 @@ def make_handler(app: App):
             path = url.path
             if path in ("/", "/index.html"):
                 return self._send(200, (STATIC_DIR / "index.html").read_bytes(), "text/html")
+            if path == "/models":
+                return self._send(200, (STATIC_DIR / "models.html").read_bytes(), "text/html")
             if path.startswith("/static/"):
                 name = path[len("/static/"):]
                 if name in STATIC_FILES:

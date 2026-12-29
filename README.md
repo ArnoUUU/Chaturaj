@@ -2,6 +2,22 @@
 A Chaturaji (4-player chess) engine: a rules engine, a PyTorch self-play bot, and a
 chess.com game scraper.
 
+## Play and compare engines
+
+Run `python -m gui.play` and open **About models** to see how each installed opponent plays. Choose a lineup to practice against different styles, face three saved opponents, or watch a mixed game. You can change individual seats before starting.
+
+### What changed in NNUE v3?
+
+The [NNUE v3 research note](paper/chaturaji.pdf) covers 16 training runs and 16,384 games, including 6,144 games used to generate training and evaluation data. The new network learns which moves search prefers, how likely each player is to finish ahead, and how moves affect rivals.
+
+| Direct comparison with NNUE PUCT | Games | v3-15 pair score |
+|---|---:|---:|
+| 1,024 simulations per move, three mixed lineups | 2,304 | 54.6% |
+| 250 ms per move with Competitive and g18 | 768 | 49.8% |
+| 250 ms per move with Competitive and Gen8 | 768 | 48.2% |
+
+Each comparison scores a win on points as one and a tie as half. The two timed tests used different openings. Both intervals include 50%. At the same time budget, v3-15 completed about 43% fewer simulations. The research weights and run archives remain outside this repository.
+
 | Folder | What it is |
 |---|---|
 | [`chaturaji/`](chaturaji/README.md) | Board state and rules: move generation, scoring, game records, notation, terminal viewer |

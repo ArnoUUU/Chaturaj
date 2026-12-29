@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About models · Chaturaji</title>
+<link rel="stylesheet" href="/static/play.css">
+</head>
+<body>
+<main>
+  <article class="guide">
+    <div class="heading"><a href="/">← Chaturaji</a><span id="count" class="muted"></span></div>
+    <h1>About models</h1>
+    <p class="muted">Choose an opponent in the Players menu before or during a game. The game clock keeps running while you read.</p>
+    <section><h2>Research models</h2>
+      <p>NNUE v3 learns which moves search favors and how each move affects the four players.
+      In mixed games, v3-15 scored 54.6% against NNUE PUCT at equal simulations.
+      Its advantage disappeared at 250 ms per move. The v3 weights are private.
+      The list below shows your installed opponents.</p>
+    </section>
+    <nav id="families" aria-label="Model families"></nav>
+    <div id="catalog" aria-live="polite">Loading opponents…</div>
+  </article>
+</main>
+<script>
+const catalog = document.getElementById("catalog");
+const groups = new Map();
+function add(parent, tag, text, cls = "") {
+  const el = document.createElement(tag);
+  el.className = cls;
+  el.textContent = text;
+  parent.appendChild(el);
+  return el;
+}
+fetch("/api/bots").then(r => r.json()).then(({options}) => {
+  catalog.replaceChildren();
+  const bots = options.filter(o => o.value !== "human");
+  document.getElementById("count").textContent = bots.filter(o => !o.unavailable).length + " playable opponents";
+  for (const bot of bots) {
+    if (!groups.has(bot.group)) {
+      const section = add(catalog, "section", "");
+      section.id = "family-" + groups.size;
+      add(section, "h2", bot.group);
+      add(document.getElementById("families"), "a", bot.group).href = "#" + section.id;
+      groups.set(bot.group, section);
+    }
+    const row = add(groups.get(bot.group), "div", "", "model-row");
+    add(row, "h3", bot.label);
+    const body = add(row, "div", "");
+    add(body, "p", bot.note);
+    if (bot.unavailable) add(body, "small", bot.unavailable, "missing");
+  }
+}).catch(() => { catalog.textContent = "Could not load the model list. Refresh to retry."; });
+</script>
+</body>
+</html>
