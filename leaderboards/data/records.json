@@ -155,6 +155,12 @@
    2926.0,
    2718.8,
    2493.2
+  ],
+  [
+   "2026-12-30",
+   2956.0,
+   2715.9,
+   2489.7
   ]
  ],
  "biggest_drop_1d": {
@@ -164,10 +170,10 @@
   "username": "EternalVoias"
  },
  "biggest_drop_7d": {
-  "date": "2026-12-29",
-  "rating": -221,
-  "uid": "528820085",
-  "username": "Taran0915"
+  "date": "2026-12-30",
+  "rating": -229,
+  "uid": "45984622",
+  "username": "Te7ris_4_Jeff"
  },
  "biggest_gain_1d": {
   "date": "2026-12-06",
@@ -181,7 +187,7 @@
   "uid": "528820085",
   "username": "Taran0915"
  },
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "longest_reign": {
   "days": 12,
   "end": "2026-12-16",
@@ -190,94 +196,94 @@
   "username": "IHaveTheSauce"
  },
  "most_days_at_number_one": {
-  "days": 21,
+  "days": 22,
   "uid": "91873494",
   "username": "IHaveTheSauce"
  },
  "most_days_in_top10": {
-  "days": 25,
+  "days": 26,
   "uid": "405776735",
   "username": "Gangster_h"
  },
  "movers": {
   "down": [
    {
-    "change": -108,
-    "rank": 24,
-    "rating": 2549,
+    "change": -135,
+    "rank": 50,
+    "rating": 2454,
+    "uid": "12784938",
+    "username": "anurag_b"
+   },
+   {
+    "change": -130,
+    "rank": 90,
+    "rating": 2395,
+    "uid": "306573547",
+    "username": "Event_Horizons"
+   },
+   {
+    "change": -121,
+    "rank": 69,
+    "rating": 2428,
     "uid": "45984622",
     "username": "Te7ris_4_Jeff"
    },
    {
     "change": -60,
-    "rank": 12,
-    "rating": 2589,
-    "uid": "12784938",
-    "username": "anurag_b"
+    "rank": 23,
+    "rating": 2542,
+    "uid": "596314302",
+    "username": "EternalVoias"
    },
    {
-    "change": -50,
-    "rank": 37,
-    "rating": 2489,
-    "uid": "573906528",
-    "username": "ChessKillers112"
-   },
-   {
-    "change": -46,
-    "rank": 68,
-    "rating": 2430,
-    "uid": "35325324",
-    "username": "SirAlFresco"
-   },
-   {
-    "change": -35,
-    "rank": 18,
-    "rating": 2577,
-    "uid": "184365981",
-    "username": "Seahawk_Fan_10"
+    "change": -60,
+    "rank": 28,
+    "rating": 2518,
+    "uid": "202697157",
+    "username": "Jonnie7"
    }
   ],
   "up": [
    {
-    "change": 69,
+    "change": 71,
+    "rank": 42,
+    "rating": 2478,
+    "uid": "412555867",
+    "username": "IHaveTheFrost"
+   },
+   {
+    "change": 55,
+    "rank": 62,
+    "rating": 2440,
+    "uid": "165379709",
+    "username": "Sheique"
+   },
+   {
+    "change": 50,
     "rank": 29,
-    "rating": 2528,
-    "uid": "50645954",
-    "username": "qilp"
+    "rating": 2517,
+    "uid": "543342645",
+    "username": "qawars"
    },
    {
-    "change": 40,
-    "rank": 17,
-    "rating": 2578,
-    "uid": "202697157",
-    "username": "Jonnie7"
+    "change": 49,
+    "rank": 56,
+    "rating": 2447,
+    "uid": "27116920",
+    "username": "otakarv"
    },
    {
-    "change": 32,
-    "rank": 30,
+    "change": 46,
+    "rank": 27,
     "rating": 2525,
-    "uid": "306573547",
-    "username": "Event_Horizons"
-   },
-   {
-    "change": 31,
-    "rank": 26,
-    "rating": 2543,
-    "uid": "96524100",
-    "username": "FrankWuh170"
-   },
-   {
-    "change": 29,
-    "rank": 13,
-    "rating": 2585,
-    "uid": "467237342",
-    "username": "Rayquaza0309"
+    "uid": "633384738",
+    "username": "DoctorNocturnis"
    }
   ]
  },
  "number_one": {
-  "days": 2,
-  "end": "2026-12-29",
+  "days": 3,
+  "end": "2026-12-30",
   "start": "2026-12-28",
   "uid": "91873494",
   "username": "IHaveTheSauce"
