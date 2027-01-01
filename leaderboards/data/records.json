@@ -1,9 +1,9 @@
 {
  "all_time_high": {
-  "date": "2026-12-01",
-  "rating": 2965,
-  "uid": "91208070",
-  "username": "Articpolarbear"
+  "date": "2027-01-01",
+  "rating": 2967,
+  "uid": "91873494",
+  "username": "IHaveTheSauce"
  },
  "avg_series": [
   [
@@ -161,6 +161,12 @@
    2956.0,
    2715.9,
    2489.7
+  ],
+  [
+   "2027-01-01",
+   2967.0,
+   2721.0,
+   2493.0
   ]
  ],
  "biggest_drop_1d": {
@@ -170,8 +176,8 @@
   "username": "EternalVoias"
  },
  "biggest_drop_7d": {
-  "date": "2026-12-30",
-  "rating": -229,
+  "date": "2027-01-01",
+  "rating": -265,
   "uid": "45984622",
   "username": "Te7ris_4_Jeff"
  },
@@ -187,7 +193,7 @@
   "uid": "528820085",
   "username": "Taran0915"
  },
- "date": "2026-12-30",
+ "date": "2027-01-01",
  "longest_reign": {
   "days": 12,
   "end": "2026-12-16",
@@ -196,95 +202,23 @@
   "username": "IHaveTheSauce"
  },
  "most_days_at_number_one": {
-  "days": 22,
+  "days": 23,
   "uid": "91873494",
   "username": "IHaveTheSauce"
  },
  "most_days_in_top10": {
-  "days": 26,
+  "days": 27,
   "uid": "405776735",
   "username": "Gangster_h"
  },
  "movers": {
-  "down": [
-   {
-    "change": -135,
-    "rank": 50,
-    "rating": 2454,
-    "uid": "12784938",
-    "username": "anurag_b"
-   },
-   {
-    "change": -130,
-    "rank": 90,
-    "rating": 2395,
-    "uid": "306573547",
-    "username": "Event_Horizons"
-   },
-   {
-    "change": -121,
-    "rank": 69,
-    "rating": 2428,
-    "uid": "45984622",
-    "username": "Te7ris_4_Jeff"
-   },
-   {
-    "change": -60,
-    "rank": 23,
-    "rating": 2542,
-    "uid": "596314302",
-    "username": "EternalVoias"
-   },
-   {
-    "change": -60,
-    "rank": 28,
-    "rating": 2518,
-    "uid": "202697157",
-    "username": "Jonnie7"
-   }
-  ],
-  "up": [
-   {
-    "change": 71,
-    "rank": 42,
-    "rating": 2478,
-    "uid": "412555867",
-    "username": "IHaveTheFrost"
-   },
-   {
-    "change": 55,
-    "rank": 62,
-    "rating": 2440,
-    "uid": "165379709",
-    "username": "Sheique"
-   },
-   {
-    "change": 50,
-    "rank": 29,
-    "rating": 2517,
-    "uid": "543342645",
-    "username": "qawars"
-   },
-   {
-    "change": 49,
-    "rank": 56,
-    "rating": 2447,
-    "uid": "27116920",
-    "username": "otakarv"
-   },
-   {
-    "change": 46,
-    "rank": 27,
-    "rating": 2525,
-    "uid": "633384738",
-    "username": "DoctorNocturnis"
-   }
-  ]
+  "down": [],
+  "up": []
  },
  "number_one": {
-  "days": 3,
-  "end": "2026-12-30",
-  "start": "2026-12-28",
+  "days": 1,
+  "end": "2027-01-01",
+  "start": "2027-01-01",
   "uid": "91873494",
   "username": "IHaveTheSauce"
  },
