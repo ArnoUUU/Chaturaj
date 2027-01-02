@@ -167,6 +167,12 @@
    2967.0,
    2721.0,
    2493.0
+  ],
+  [
+   "2027-01-02",
+   2967.0,
+   2721.0,
+   2492.1
   ]
  ],
  "biggest_drop_1d": {
@@ -182,10 +188,10 @@
   "username": "Te7ris_4_Jeff"
  },
  "biggest_gain_1d": {
-  "date": "2026-12-06",
-  "rating": 132,
-  "uid": "93288496",
-  "username": "IShowSevereAutism"
+  "date": "2027-01-02",
+  "rating": 137,
+  "uid": "45984622",
+  "username": "Te7ris_4_Jeff"
  },
  "biggest_gain_7d": {
   "date": "2026-12-05",
@@ -193,7 +199,7 @@
   "uid": "528820085",
   "username": "Taran0915"
  },
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "longest_reign": {
   "days": 12,
   "end": "2026-12-16",
@@ -202,22 +208,94 @@
   "username": "IHaveTheSauce"
  },
  "most_days_at_number_one": {
-  "days": 23,
+  "days": 24,
   "uid": "91873494",
   "username": "IHaveTheSauce"
  },
  "most_days_in_top10": {
-  "days": 27,
+  "days": 28,
   "uid": "405776735",
   "username": "Gangster_h"
  },
  "movers": {
-  "down": [],
-  "up": []
+  "down": [
+   {
+    "change": -40,
+    "rank": 94,
+    "rating": 2383,
+    "uid": "15573690",
+    "username": "SahinAydin"
+   },
+   {
+    "change": -39,
+    "rank": 54,
+    "rating": 2450,
+    "uid": "461785228",
+    "username": "alejocabrera2025"
+   },
+   {
+    "change": -39,
+    "rank": 85,
+    "rating": 2397,
+    "uid": "304260827",
+    "username": "Ignacio_Campana"
+   },
+   {
+    "change": -35,
+    "rank": 88,
+    "rating": 2391,
+    "uid": "17466048",
+    "username": "NewNotMaster"
+   },
+   {
+    "change": -19,
+    "rank": 38,
+    "rating": 2491,
+    "uid": "202697157",
+    "username": "Jonnie7"
+   }
+  ],
+  "up": [
+   {
+    "change": 137,
+    "rank": 19,
+    "rating": 2577,
+    "uid": "45984622",
+    "username": "Te7ris_4_Jeff"
+   },
+   {
+    "change": 30,
+    "rank": 81,
+    "rating": 2403,
+    "uid": "11570322",
+    "username": "abarber12"
+   },
+   {
+    "change": 22,
+    "rank": 40,
+    "rating": 2489,
+    "uid": "50255676",
+    "username": "agm2920"
+   },
+   {
+    "change": 19,
+    "rank": 65,
+    "rating": 2429,
+    "uid": "229369763",
+    "username": "mittens1729"
+   },
+   {
+    "change": 17,
+    "rank": 70,
+    "rating": 2421,
+    "uid": "108101818",
+    "username": "Orangevillemike"
+   }
+  ]
  },
  "number_one": {
-  "days": 1,
-  "end": "2027-01-01",
+  "days": 2,
+  "end": "2027-01-02",
   "start": "2027-01-01",
   "uid": "91873494",
   "username": "IHaveTheSauce"
